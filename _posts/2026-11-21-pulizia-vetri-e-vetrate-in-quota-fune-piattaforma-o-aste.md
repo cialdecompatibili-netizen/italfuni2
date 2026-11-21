@@ -7,7 +7,7 @@ excerpt: "Come si puliscono vetri e vetrate ad alta quota: lavoro su fune, piatt
 seo_title: "Pulizia vetri in quota: fune, piattaforma o aste? Guida"
 seo_description: "Come si puliscono vetri e vetrate in quota: lavoro su fune, piattaforma aerea o aste telescopiche. Pro, limiti e come scegliere. Sopralluogo gratuito."
 header:
-  teaser: /assets/foto/pulizia-vetri-su-fune-italfuni-1.jpg
+  teaser: /assets/foto/blog-pulizia-vetri-in-quota.webp
 categories:
   - guide
 ---

@@ -7,7 +7,7 @@ excerpt: "Edilizia su fune, lavori su corda, edilizia acrobatica: cosa significa
 seo_title: "Edilizia su fune: cos'è e quali lavori si fanno (Lazio)"
 seo_description: "Cos'è l'edilizia su fune (o acrobatica), quali lavori si fanno senza ponteggi, quando conviene e quando no. Guida per Roma e Lazio con sopralluogo gratuito."
 header:
-  teaser: /assets/foto/lavori-su-fune-facciata-italfuni.jpg
+  teaser: /assets/foto/blog-edilizia-su-fune.webp
 categories:
   - guide
 ---

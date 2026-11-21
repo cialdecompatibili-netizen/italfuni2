@@ -7,7 +7,7 @@ excerpt: "Grondaia che perde, si stacca o trabocca: quando basta riparare, quand
 seo_title: "Riparazione e sostituzione grondaie senza ponteggi: guida"
 seo_description: "Grondaia rotta o da rifare? Quando basta riparare, quando sostituire e come si lavora senza ponteggi, su fune. Guida con domande frequenti e sopralluogo gratuito."
 header:
-  teaser: /assets/foto/grondaie-su-fune-italfuni.jpg
+  teaser: /assets/foto/blog-grondaie-senza-ponteggi.webp
 categories:
   - guide
 ---
