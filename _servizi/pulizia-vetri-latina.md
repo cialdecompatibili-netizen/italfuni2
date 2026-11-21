@@ -5,6 +5,7 @@ redirect_from:
 layout: single
 in_home: false
 title: "Pulizia vetri su fune a Latina e provincia"
+seo_title: "Pulizia vetri e vetrate a Latina su fune, anche in quota"
 citta: "Latina"
 excerpt: "Pulizia vetri e vetrate a Latina e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
 seo_description: "Pulizia vetri e vetrate a Latina e provincia con lavori su fune, senza ponteggi. Sopralluogo e preventivo gratuito con Italfuni."
@@ -80,3 +81,5 @@ Se invece è il tuo tetto ad avere bisogno di un intervento ecco il servizio su 
 Richiedi un **preventivo gratuito** per risparmiare sulla pulizia dei tuoi vetri ad alta quota grazie ad Italfuni.
 
 Per una panoramica completa leggi anche la pagina [pulizia vetri e vetrate]({{ '/servizi/pulizia-vetri/' | relative_url }}).
+
+**Approfondimento:** [Pulizia vetri in quota: fune, piattaforma o aste telescopiche?]({{ '/guide/pulizia-vetri-e-vetrate-in-quota-fune-piattaforma-o-aste/' | relative_url }})

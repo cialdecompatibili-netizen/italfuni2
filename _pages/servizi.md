@@ -3,6 +3,8 @@ redirect_from:
   - /servizio/servizi-per-provincia/
 layout: single
 title: "Servizi"
+seo_description: "Tutti i servizi Italfuni su fune, senza ponteggi: grondaie, tetti, facciate, vetri, potatura, linee vita e altro nel Lazio. Sopralluogo gratuito."
+seo_title: "Servizi di edilizia su fune: grondaie, tetti, facciate, vetri"
 permalink: /servizi/
 author_profile: false
 classes: wide

@@ -5,6 +5,7 @@ redirect_from:
 layout: single
 in_home: false
 title: "Potatura alberi a Viterbo"
+seo_title: "Potatura alberi a Viterbo su corda, senza ponteggi"
 citta: "Viterbo"
 excerpt: "Potatura alberi a Viterbo e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
 seo_description: "Potatura alberi a Viterbo e provincia con lavori su fune, senza ponteggi. Sopralluogo e preventivo gratuito con Italfuni."

@@ -72,3 +72,5 @@ La fune dà il meglio su **interventi mirati e punti difficili**. Per rifaciment
 - il **comune** e se è un condominio, un'azienda o una casa
 
 Sopralluogo gratuito e preventivo chiaro, senza impegno.
+
+**Approfondimento:** [Edilizia su fune: cos'è e quali lavori si possono fare]({{ '/guide/edilizia-su-fune-cose-e-quali-lavori-si-possono-fare/' | relative_url }})

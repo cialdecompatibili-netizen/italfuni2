@@ -98,3 +98,5 @@ Si risparmia sul noleggio del ponteggio e sui tempi di montaggio e smontaggio. I
 - il **comune** e se è un ufficio, un condominio o un negozio
 
 Con queste informazioni capiamo subito se serve un sopralluogo, e ti diamo un preventivo gratuito senza impegno.
+
+**Approfondimento:** [Pulizia vetri in quota: fune, piattaforma o aste telescopiche?]({{ '/guide/pulizia-vetri-e-vetrate-in-quota-fune-piattaforma-o-aste/' | relative_url }})

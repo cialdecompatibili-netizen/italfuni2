@@ -4,9 +4,9 @@ redirect_from:
   - /servizi/riparazione-e-pulizia-grondaie/
 layout: single
 title: "Pulizia e riparazione grondaie su fune"
-seo_title: "Riparazione e sostituzione grondaie senza ponteggi"
+seo_title: "Riparazione e sostituzione grondaie senza ponteggi nel Lazio"
 description: "Pulizia e riparazione di grondaie e pluviali dall'alto, senza ponteggi."
-seo_description: "Grondaie e pluviali intasati o rotti? Pulizia e riparazione su fune, senza ponteggio. Sopralluogo gratuito e preventivo chiaro su WhatsApp."
+seo_description: "Riparazione, sostituzione e rifacimento di grondaie e pluviali senza ponteggi, su fune a Roma e nel Lazio. Sopralluogo gratuito e preventivo chiaro su WhatsApp."
 foto: "pulizia-gronda-su-fune-scala"
 ordine: 2
 in_home: true
@@ -85,3 +85,5 @@ Con questi tre elementi capiamo già se serve un sopralluogo o se basta un inter
 - [Grondaie a Latina]({{ '/pulizia-manutenzione-e-sostituzione-grondaie-su-fune-latina/' | relative_url }})
 - [Grondaie a Rieti]({{ '/pulizia-e-riparazione-grondaie-su-fune-a-rieti/' | relative_url }})
 - [Grondaie a Frosinone]({{ '/pulizia-e-riparazione-grondaie-su-fune-a-frosinone/' | relative_url }})
+
+**Approfondimento:** [Grondaie: riparazione, sostituzione o rifacimento senza ponteggi]({{ '/guide/grondaie-riparazione-sostituzione-rifacimento-senza-ponteggi/' | relative_url }})

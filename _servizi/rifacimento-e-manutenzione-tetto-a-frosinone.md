@@ -5,6 +5,7 @@ redirect_from:
 layout: single
 in_home: false
 title: "Rifacimento tetto Frosinone e provincia: preventivi"
+seo_title: "Rifacimento e manutenzione tetto a Frosinone, senza ponteggi"
 citta: "Frosinone"
 excerpt: "Rifacimento e manutenzione tetti a Frosinone e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
 seo_description: "Rifacimento e manutenzione tetti a Frosinone e provincia con lavori su fune, senza ponteggi. Sopralluogo e preventivo gratuito con Italfuni."

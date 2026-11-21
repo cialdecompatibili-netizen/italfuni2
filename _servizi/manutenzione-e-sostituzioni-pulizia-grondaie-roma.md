@@ -5,10 +5,10 @@ redirect_from:
 layout: single
 in_home: false
 title: "Manutenzione, sostituzioni e pulizia grondaie a Roma"
-seo_title: "Pulizia e riparazione grondaie a Roma, senza ponteggi"
+seo_title: "Pulizia grondaie a Roma senza ponteggi: sopralluogo gratis"
 citta: "Roma"
 excerpt: "Pulizia, riparazione e sostituzione grondaie a Roma e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
-seo_description: "Grondaie intasate, rotte o da sostituire a Roma? Lavoriamo su fune, senza ponteggi. Sopralluogo gratuito e preventivo chiaro: scrivici su WhatsApp con 3 foto."
+seo_description: "Pulizia grondaie a Roma e provincia su fune, senza ponteggi né cestelli. Sopralluogo gratuito: mandaci 3 foto su WhatsApp e ricevi un preventivo chiaro."
 categories:
   - servizi
 faq:
@@ -83,3 +83,5 @@ Per una panoramica completa leggi anche la pagina [pulizia, riparazione e sostit
 - [Ristrutturazione e manutenzione tetto a Roma]({{ '/ristrutturazione-e-manutenzione-tetti-roma/' | relative_url }})
 - [Potatura alberi a Roma]({{ '/potatura-alberi-roma/' | relative_url }})
 - [Tutti i servizi a Roma e provincia]({{ '/servizi/provincia/roma/' | relative_url }})
+
+**Approfondimento:** [Grondaie: riparazione, sostituzione o rifacimento senza ponteggi]({{ '/guide/grondaie-riparazione-sostituzione-rifacimento-senza-ponteggi/' | relative_url }})

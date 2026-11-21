@@ -93,3 +93,5 @@ Per una panoramica completa leggi anche la pagina [pulizia vetri e vetrate]({{ '
 - [Pulizia e riparazione grondaie a Roma]({{ '/manutenzione-e-sostituzioni-pulizia-grondaie-roma/' | relative_url }})
 - [Ristrutturazione e manutenzione tetto a Roma]({{ '/ristrutturazione-e-manutenzione-tetti-roma/' | relative_url }})
 - [Tutti i servizi a Roma e provincia]({{ '/servizi/provincia/roma/' | relative_url }})
+
+**Approfondimento:** [Pulizia vetri in quota: fune, piattaforma o aste telescopiche?]({{ '/guide/pulizia-vetri-e-vetrate-in-quota-fune-piattaforma-o-aste/' | relative_url }})
