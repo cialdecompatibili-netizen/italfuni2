@@ -113,6 +113,15 @@ a.nv__dd-item.active, a.nv__dd-item.active:visited, a.nv__dd-item.active:hover {
   .nv__item.show > .nv__dd--wide { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .25rem 1.4rem; }
   .nv__dd--wide > .nv__dd-item:first-child { grid-column: 1 / -1; text-align: center; padding: .55rem 1rem; margin-bottom: .35rem; border-bottom: 1px solid #e8e8e8; }
   .nv__col { min-width: 0; }
+  /* 29/11/2026: gruppo LUNGO (11+ voci, es. "Altri servizi su fune") = riga intera sotto, voci su 4 colonne.
+     Prima restava in una sola colonna a sinistra, lunghissima, e la tendina scorreva. Soglia: cambia il 12 (= voci + 1 titolo). */
+  .nv__dd--wide > .nv__col:has(> .nv__dd-item:nth-child(12)) { grid-column: 1 / -1; columns: 4; column-gap: 1.4rem; margin-top: .4rem; }
+  .nv__dd--wide > .nv__col:has(> .nv__dd-item:nth-child(12)) > .nv__head { column-span: all; }
+  .nv__dd--wide > .nv__col:has(> .nv__dd-item:nth-child(12)) > .nv__dd-item { break-inside: avoid; }
+  /* piu' larga e voci piu' compatte: tutto il menu entra in uno schermo da laptop senza scorrere */
+  .nv__dd--wide { max-width: 76rem; }
+  .nv__dd--wide > .nv__dd-item:first-child { padding-top: .35rem; padding-bottom: .35rem; }
+  .nv__item.show > .nv__dd--wide .nv__col .nv__dd-item { padding: .24rem .8rem; font-size: .86rem; line-height: 1.28; }
 }
 .nv__head { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--t-accent, #8a6400); padding: .3rem 1rem .4rem; margin-bottom: .2rem; border-bottom: 2px solid #efbb20; }
 .nv__dd--wide .nv__col .nv__dd-item { padding: .38rem 1rem; font-size: .9rem; line-height: 1.35; }
