@@ -8,6 +8,7 @@ seo_title: "Ponteggio o fune: quando conviene, costi e cosa dice la legge (guida
 seo_description: "Ponteggio, lavori su fune o piattaforma? Confronto onesto, voci di costo, cosa dice il D.Lgs. 81/2008, bonus 2026 e 6 domande per scegliere. Sopralluogo gratuito."
 header:
   teaser: /assets/foto/lavori-facciata-cornicione-su-fune-andrew-arancione.jpg
+# NON TOGLIERE il permalink: fissa l'URL anche se si aggiungono categorie (vedi _includes/blog-lista.html)
 permalink: /guide/ponteggio-o-fune-come-scegliere-e-quanto-costa/
 categories:
   - guide

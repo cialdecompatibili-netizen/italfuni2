@@ -8,6 +8,7 @@ seo_title: "Riparazione e sostituzione grondaie senza ponteggi: guida"
 seo_description: "Grondaia rotta o da rifare? Quando basta riparare, quando sostituire e come si lavora senza ponteggi, su fune. Guida con domande frequenti e sopralluogo gratuito."
 header:
   teaser: /assets/foto/blog-grondaie-senza-ponteggi.webp
+# NON TOGLIERE il permalink: fissa l'URL anche se si aggiungono categorie (vedi _includes/blog-lista.html)
 permalink: /guide/grondaie-riparazione-sostituzione-rifacimento-senza-ponteggi/
 categories:
   - guide

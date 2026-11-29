@@ -8,6 +8,7 @@ seo_title: "Linee vita sul tetto: ogni quanto controllarle (UNI 11560)"
 seo_description: "Ogni quanto va verificata una linea vita sul tetto: intervallo, controllo dopo una caduta, cosa si ispeziona e chi firma il report. Sopralluogo gratuito."
 header:
   teaser: /assets/foto/blog-linee-vita-verifica-tetto.webp
+# NON TOGLIERE il permalink: fissa l'URL anche se si aggiungono categorie (vedi _includes/blog-lista.html)
 permalink: /guide/linee-vita-sul-tetto-ogni-quanto-controllare-e-cosa-fare-dopo-una-caduta/
 categories:
   - guide

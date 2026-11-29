@@ -33,3 +33,12 @@ Sito Jekyll su GitHub Pages: https://cialdecompatibili-netizen.github.io/edilext
 - Fare le modifiche in una sola chiamata, risposte brevissime.
 ## Regola di design (da Mirco, ottobre 2026)
 - MAI bordi laterali colorati (border-left verde oliva o simili) su box, citazioni, avvisi, strisce CTA: sembrano fatti da un'IA. Nessuna barretta colorata a sinistra, mai. Usare box puliti con sfondo leggero o bordo uniforme.
+
+## Blog, categorie e pagine servizio (aggiornato 29/11/2026)
+- Blog: tutto in `_includes/blog-lista.html` (barra argomenti + card), usato da `_pages/blog.md` e da `_pages/cat-*.md` (una per argomento, URL `/blog/<argomento>/`). Le istruzioni per aggiungere un argomento sono nel commento in cima all'include.
+- Articoli: categorie = `guide` + un argomento. Ogni post ha `permalink: /guide/<slug>/` esplicito perche' il permalink globale e' `/:categories/:title/` (cambiare categorie senza permalink romperebbe gli URL).
+- Pagine servizio per citta': `_servizi/<servizio>-a-<citta>.md` con `citta:` e `foto:` nel front matter; generate dallo script `C:\Users\mirco\Desktop\claudetemp\gen_italfuni_servizi.py` (non sovrascrive i file esistenti). Servizi presenti per tutte e 5 le province: condizionatori, canne fumarie, dissuasori, guano, antimuschio, ispezione, campanili, potatura.
+- Contatti: form -> Cloudflare Worker esterno (`contatti-form.evabomboniere.workers.dev`), provincia/comune/telefono accodati nel messaggio. Vedi commento NOTA WORKER in `_pages/contatti.md`.
+- Menu: voce Contatti evidenziata gialla in `assets/css/menu.css` (selettore per href).
+- Niente Jekyll locale (bundler fallisce): si verifica sul sito dopo la build GitHub Actions.
+- Foto guide generate con Gemini: `claudetemp\foto_guide_italfuni.py` (esempio di come collegarle ai post).

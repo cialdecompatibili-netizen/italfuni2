@@ -101,6 +101,11 @@ permalink: /contatti/
 </div>
 
 <script>
+/* NOTA WORKER: il form scrive a un Cloudflare Worker (ENDPOINT sotto) che invia la mail. Il worker NON e' in questo repo
+   e legge solo nome, email, messaggio: per questo telefono, provincia e comune vengono accodati DENTRO il campo
+   messaggio (vedi submit). Se aggiungi un campo nuovo, accodalo allo stesso modo oppure aggiorna il worker.
+   Anti-spam: sfida ALTCHA (richiesta ?challenge=1 al worker) + campo trappola "website" nascosto. Non toglierli.
+   Comuni: oggetto COMUNI sotto (ISTAT, Lazio). "Altra provincia" = comune scritto a mano (campo cf-comune-txt). */
 (function () {
   var form = document.getElementById('cf-form');
   var esito = document.getElementById('cf-esito');

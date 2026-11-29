@@ -8,6 +8,7 @@ seo_title: "Edilizia su fune: cos'è e quali lavori si fanno (Lazio)"
 seo_description: "Cos'è l'edilizia su fune (o acrobatica), quali lavori si fanno senza ponteggi, quando conviene e quando no. Guida per Roma e Lazio con sopralluogo gratuito."
 header:
   teaser: /assets/foto/blog-edilizia-su-fune.webp
+# NON TOGLIERE il permalink: fissa l'URL anche se si aggiungono categorie (vedi _includes/blog-lista.html)
 permalink: /guide/edilizia-su-fune-cose-e-quali-lavori-si-possono-fare/
 categories:
   - guide

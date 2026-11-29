@@ -1,3 +1,32 @@
+{%- comment -%}
+=====================================================================================
+ BLOG: COME FUNZIONA  (_includes/blog-lista.html)   aggiornato 29/11/2026
+ Questo file disegna TUTTO il blog: barra argomenti + lista di card. Lo usano:
+   - _pages/blog.md            ->  {% include blog-lista.html %}            (tutti gli articoli)
+   - _pages/cat-<nome>.md      ->  {% include blog-lista.html cat="Nome" %} (solo quella categoria)
+ Se cambi l'aspetto delle card o della barra, cambialo SOLO qui: vale per tutte le pagine.
+
+ CATEGORIE DEGLI ARTICOLI (campo categories: nel front matter di _posts/*.md)
+   - "guide" e' la categoria comune a tutti: la pillola porta a /blog/ e NON compare nella barra.
+   - la seconda categoria e' l'ARGOMENTO (Grondaie, Vetri, Piccioni...): compare nella barra e
+     la pillola porta a /blog/<argomento-slugificato>/.
+   - le card mostrano al massimo 2 pillole (limit:2): tieni "guide" per prima, l'argomento per seconda.
+
+ ===== COME SI AGGIUNGE UN ARGOMENTO NUOVO =====
+   1) metti l'argomento in categories: dell'articolo (es.  - Tetti)
+   2) crea _pages/cat-tetti.md copiando una cat-*.md (permalink /blog/tetti/, categoria: "Tetti",
+      e nell'include cat="Tetti"). Senza questa pagina la pillola/voce di barra porta a un 404.
+   Il nome in categoria: e in cat="..." deve essere IDENTICO (maiuscole e spazi) a quello nei post.
+
+ PUNTO CRITICO - URL DEGLI ARTICOLI: _config.yml ha permalink /:categories/:title/, quindi
+   aggiungere una categoria cambierebbe l'URL (e romperebbe link interni e Google). Per questo
+   OGNI articolo ha un  permalink: /guide/<slug>/  esplicito. Nei NUOVI articoli mettilo sempre,
+   prima di categories:. Se lo togli, l'URL diventa /guide/<argomento>/<slug>/ e i vecchi link muoiono
+   (in quel caso servirebbe redirect_from: con il vecchio indirizzo = 301).
+ ERRORE TIPICO: il filtro slugify va applicato alla sola categoria, poi si antepone /blog/
+   ({{ c | slugify | prepend: '/blog/' }}); se si slugifica l'intero percorso esce "blog-nome".
+=====================================================================================
+{%- endcomment -%}
 <style>
 .blog-list { list-style: none; padding: 0; margin: 1em 0 0; }
 

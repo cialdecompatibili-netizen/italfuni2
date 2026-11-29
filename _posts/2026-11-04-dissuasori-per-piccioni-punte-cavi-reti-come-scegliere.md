@@ -8,6 +8,7 @@ seo_title: "Dissuasori per piccioni: punte, cavi o reti? Cosa funziona davvero"
 seo_description: "Dissuasori per piccioni su cornicioni e balconi: punte smusse, cavi tensionati e reti, cosa funziona, cosa evitare e perché la manutenzione conta. Sopralluogo gratuito."
 header:
   teaser: /assets/foto/blog-dissuasori-piccioni-cornicione.webp
+# NON TOGLIERE il permalink: fissa l'URL anche se si aggiungono categorie (vedi _includes/blog-lista.html)
 permalink: /guide/dissuasori-per-piccioni-punte-cavi-reti-come-scegliere/
 categories:
   - guide

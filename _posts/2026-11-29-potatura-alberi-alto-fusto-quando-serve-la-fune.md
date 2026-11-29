@@ -8,6 +8,7 @@ seo_title: "Potatura alberi ad alto fusto su fune: quando serve e cosa chiedere"
 seo_description: "Potatura di alberi ad alto fusto su fune: quando conviene rispetto a piattaforma o gru, come si lavora, cosa chiedere alla ditta e come avere un preventivo gratuito."
 header:
   teaser: /assets/foto/potatura-albero-su-fune.jpg
+# NON TOGLIERE il permalink: fissa l'URL anche se si aggiungono categorie (vedi _includes/blog-lista.html)
 permalink: /guide/potatura-alberi-alto-fusto-quando-serve-la-fune/
 categories:
   - guide
