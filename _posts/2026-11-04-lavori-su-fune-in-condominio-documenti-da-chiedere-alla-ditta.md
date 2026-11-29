@@ -8,8 +8,10 @@ seo_title: "Lavori su fune in condominio: documenti da chiedere alla ditta (guid
 seo_description: "Lavori su fune in condominio: DURC, formazione, valutazione dei rischi, polizza e doppia fune. Elenco dei documenti da chiedere e cosa mettere nel preventivo."
 header:
   teaser: /assets/foto/blog-condominio-lavori-su-fune-documenti.webp
+permalink: /guide/lavori-su-fune-in-condominio-documenti-da-chiedere-alla-ditta/
 categories:
   - guide
+  - Condomini
 ---
 
 Il condominio ha deciso di intervenire su facciata, cornicioni o gronde e qualcuno ha proposto i **lavori su fune**. L'assemblea vota, l'amministratore chiede i preventivi, e arriva la domanda che quasi nessuno si fa in tempo: *come faccio a capire se la ditta lavora davvero in regola?*

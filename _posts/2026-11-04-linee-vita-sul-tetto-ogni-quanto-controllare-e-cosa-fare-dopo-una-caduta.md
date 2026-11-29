@@ -8,8 +8,10 @@ seo_title: "Linee vita sul tetto: ogni quanto controllarle (UNI 11560)"
 seo_description: "Ogni quanto va verificata una linea vita sul tetto: intervallo, controllo dopo una caduta, cosa si ispeziona e chi firma il report. Sopralluogo gratuito."
 header:
   teaser: /assets/foto/blog-linee-vita-verifica-tetto.webp
+permalink: /guide/linee-vita-sul-tetto-ogni-quanto-controllare-e-cosa-fare-dopo-una-caduta/
 categories:
   - guide
+  - Sicurezza
 ---
 
 Sul tetto del tuo edificio c'è una **linea vita** installata anni fa. Hai i documenti dell'installazione, ma non ricordi quando è stata controllata l'ultima volta. È una situazione più comune di quanto si pensi, e conviene sistemarla **prima** che qualcuno debba salire sul tetto per un lavoro.

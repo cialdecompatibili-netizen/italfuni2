@@ -8,8 +8,10 @@ seo_title: "Edilizia su fune: cos'è e quali lavori si fanno (Lazio)"
 seo_description: "Cos'è l'edilizia su fune (o acrobatica), quali lavori si fanno senza ponteggi, quando conviene e quando no. Guida per Roma e Lazio con sopralluogo gratuito."
 header:
   teaser: /assets/foto/blog-edilizia-su-fune.webp
+permalink: /guide/edilizia-su-fune-cose-e-quali-lavori-si-possono-fare/
 categories:
   - guide
+  - Edilizia su fune
 ---
 
 **Edilizia su fune**, **lavori su corda** ed **edilizia acrobatica** sono nomi diversi per la stessa idea: invece di montare un ponteggio o una piattaforma, gli operatori raggiungono il punto da sistemare **scendendo con le funi** dal tetto o dal terrazzo. Serve a chi deve sistemare una grondaia, una facciata, un balcone o un tetto e vuole evitare i costi e i tempi dell'impalcatura.

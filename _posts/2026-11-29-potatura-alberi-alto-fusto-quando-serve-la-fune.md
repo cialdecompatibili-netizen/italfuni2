@@ -8,8 +8,10 @@ seo_title: "Potatura alberi ad alto fusto su fune: quando serve e cosa chiedere"
 seo_description: "Potatura di alberi ad alto fusto su fune: quando conviene rispetto a piattaforma o gru, come si lavora, cosa chiedere alla ditta e come avere un preventivo gratuito."
 header:
   teaser: /assets/foto/potatura-albero-su-fune.jpg
+permalink: /guide/potatura-alberi-alto-fusto-quando-serve-la-fune/
 categories:
   - guide
+  - Potatura
 ---
 
 Un albero molto alto vicino a una casa, a un tetto, a un muro o a una strada pone sempre lo stesso problema: **come arrivare in cima senza danneggiare nulla?** Piattaforme e gru hanno bisogno di spazio e non sempre riescono ad avvicinarsi. In questi casi si lavora **su fune**, con tecniche di arrampicata sull'albero (tree climbing).

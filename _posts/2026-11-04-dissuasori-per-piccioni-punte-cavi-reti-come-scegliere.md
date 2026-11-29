@@ -8,8 +8,10 @@ seo_title: "Dissuasori per piccioni: punte, cavi o reti? Cosa funziona davvero"
 seo_description: "Dissuasori per piccioni su cornicioni e balconi: punte smusse, cavi tensionati e reti, cosa funziona, cosa evitare e perché la manutenzione conta. Sopralluogo gratuito."
 header:
   teaser: /assets/foto/blog-dissuasori-piccioni-cornicione.webp
+permalink: /guide/dissuasori-per-piccioni-punte-cavi-reti-come-scegliere/
 categories:
   - guide
+  - Piccioni
 ---
 
 Piccioni sul cornicione, guano sul balcone, nidi nella grondaia. Il problema si ripresenta ogni anno e di solito si prova prima con rimedi "fai da te". Quello che conta è sapere **quali sistemi funzionano davvero** e come installarli senza fare danni agli animali né al palazzo.

@@ -8,8 +8,10 @@ seo_title: "Riparazione e sostituzione grondaie senza ponteggi: guida"
 seo_description: "Grondaia rotta o da rifare? Quando basta riparare, quando sostituire e come si lavora senza ponteggi, su fune. Guida con domande frequenti e sopralluogo gratuito."
 header:
   teaser: /assets/foto/blog-grondaie-senza-ponteggi.webp
+permalink: /guide/grondaie-riparazione-sostituzione-rifacimento-senza-ponteggi/
 categories:
   - guide
+  - Grondaie
 ---
 
 La grondaia gocciola sulla facciata, un tratto si è staccato o durante i temporali l'acqua trabocca invece di scendere nel pluviale. Prima o poi capita a quasi tutti gli edifici, e la domanda è sempre la stessa: **basta una riparazione, o va sostituita?** E soprattutto: serve davvero montare un ponteggio?

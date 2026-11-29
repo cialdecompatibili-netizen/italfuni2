@@ -8,8 +8,10 @@ seo_title: "Pulizia vetri in quota: fune, piattaforma o aste? Guida"
 seo_description: "Come si puliscono vetri e vetrate in quota: lavoro su fune, piattaforma aerea o aste telescopiche. Pro, limiti e come scegliere. Sopralluogo gratuito."
 header:
   teaser: /assets/foto/blog-pulizia-vetri-in-quota.webp
+permalink: /guide/pulizia-vetri-e-vetrate-in-quota-fune-piattaforma-o-aste/
 categories:
   - guide
+  - Vetri
 ---
 
 Vetrate di un condominio, finestre di un edificio alto, facciata di un negozio o di un ufficio: quando i vetri sono fuori portata, la domanda è **come arrivarci**. Le strade sono tre: **lavoro su fune**, **piattaforma aerea** (il cestello) e **aste telescopiche**. Ognuna ha un campo d'uso diverso.
