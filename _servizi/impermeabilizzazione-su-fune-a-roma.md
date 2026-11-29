@@ -25,7 +25,6 @@ faq:
     a: "No. L'impermeabilizzazione richiede supporto asciutto e temperature adatte. Con pioggia, umidità forte o gelo rimandiamo e fissiamo un'altra data."
 ---
 
-![Impermeabilizzazione su fune a Roma]({{ '/assets/foto/impermeabilizzazione-terrazzo-su-fune-1.jpg' | relative_url }})
 
 Le infiltrazioni di acqua possono essere una delle ragioni principali del deterioramento degli edifici nel tempo.
 
