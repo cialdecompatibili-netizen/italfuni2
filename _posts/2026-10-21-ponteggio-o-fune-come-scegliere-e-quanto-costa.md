@@ -4,8 +4,8 @@ author_profile: true
 title: "Ponteggio o fune? Come scegliere, cosa chiedere nel preventivo e quanto costa davvero"
 date: 2026-10-21
 excerpt: "Ponteggio, fune o piattaforma: quando conviene ciascuno, i costi che nessuno ti elenca, cosa dice la legge e le 6 domande per decidere in cinque minuti."
-seo_title: "Ponteggio o fune: quando conviene, costi e cosa dice la legge (guida 2026)"
-seo_description: "Ponteggio, lavori su fune o piattaforma? Confronto onesto, voci di costo, cosa dice il D.Lgs. 81/2008, bonus 2026 e 6 domande per scegliere. Sopralluogo gratuito."
+seo_title: "Ponteggio o fune: come scegliere e quanto costa"
+seo_description: "Ponteggio, fune o piattaforma? Quando conviene il lavoro su fune, da cosa nasce il prezzo e 6 domande per scegliere. Sopralluogo gratuito."
 header:
   teaser: /assets/foto/lavori-facciata-cornicione-su-fune-andrew-arancione.jpg
 # NON TOGLIERE il permalink: fissa l'URL anche se si aggiungono categorie (vedi _includes/blog-lista.html)

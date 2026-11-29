@@ -4,8 +4,8 @@ author_profile: true
 title: "Potatura di alberi ad alto fusto: quando serve la fune e cosa chiedere alla ditta"
 date: 2026-11-29
 excerpt: "Albero alto vicino a casa, a un tetto o a un cavo? Quando conviene potare su fune invece di usare piattaforme o gru, come si svolge il lavoro e cosa chiedere prima di dare l'incarico."
-seo_title: "Potatura alberi ad alto fusto su fune: quando serve e cosa chiedere"
-seo_description: "Potatura di alberi ad alto fusto su fune: quando conviene rispetto a piattaforma o gru, come si lavora, cosa chiedere alla ditta e come avere un preventivo gratuito."
+seo_title: "Potatura alto fusto su fune: quando serve"
+seo_description: "Potatura di alberi alti su fune: quando conviene rispetto a piattaforma o gru, come si lavora e cosa chiedere. Preventivo gratuito."
 header:
   teaser: /assets/foto/potatura-albero-su-fune.jpg
 # NON TOGLIERE il permalink: fissa l'URL anche se si aggiungono categorie (vedi _includes/blog-lista.html)

@@ -4,8 +4,8 @@ author_profile: true
 title: "Dissuasori per piccioni: punte, cavi e reti, quali funzionano e come installarli"
 date: 2026-11-04
 excerpt: "Punte, cavi tensionati o reti? Quali dissuasori per piccioni funzionano davvero, cosa evitare, come proteggere i nidi di rondini e perché serve la manutenzione."
-seo_title: "Dissuasori per piccioni: punte, cavi o reti? Cosa funziona davvero"
-seo_description: "Dissuasori per piccioni su cornicioni e balconi: punte smusse, cavi tensionati e reti, cosa funziona, cosa evitare e perché la manutenzione conta. Sopralluogo gratuito."
+seo_title: "Dissuasori per piccioni: punte, cavi o reti?"
+seo_description: "Dissuasori per piccioni su cornicioni e balconi: punte, cavi o reti, cosa funziona e cosa evitare. Installazione su fune, sopralluogo gratuito."
 header:
   teaser: /assets/foto/blog-dissuasori-piccioni-cornicione.webp
 # NON TOGLIERE il permalink: fissa l'URL anche se si aggiungono categorie (vedi _includes/blog-lista.html)

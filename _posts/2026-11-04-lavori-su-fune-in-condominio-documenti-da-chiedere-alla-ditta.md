@@ -4,8 +4,8 @@ author_profile: true
 title: "Lavori su fune in condominio: i documenti da chiedere alla ditta prima di firmare"
 date: 2026-11-04
 excerpt: "Condominio, lavori su fune: i documenti da chiedere alla ditta, cosa deve esserci nel preventivo e i segnali che devono farti fermare."
-seo_title: "Lavori su fune in condominio: documenti da chiedere alla ditta (guida 2026)"
-seo_description: "Lavori su fune in condominio: DURC, formazione, valutazione dei rischi, polizza e doppia fune. Elenco dei documenti da chiedere e cosa mettere nel preventivo."
+seo_title: "Lavori su fune in condominio: cosa chiedere"
+seo_description: "Lavori su fune in condominio: DURC, formazione, polizza e valutazione dei rischi. I documenti da chiedere alla ditta prima di firmare."
 header:
   teaser: /assets/foto/blog-condominio-lavori-su-fune-documenti.webp
 # NON TOGLIERE il permalink: fissa l'URL anche se si aggiungono categorie (vedi _includes/blog-lista.html)
