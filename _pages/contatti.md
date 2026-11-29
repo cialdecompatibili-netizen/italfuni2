@@ -38,8 +38,10 @@ permalink: /contatti/
 .cf-form label{display:block;width:100%;margin:0 0 .4rem;font-weight:600;text-align:left}
 .cf-form input[type=text],.cf-form input[type=email],.cf-form input[type=tel],.cf-form textarea{display:block;width:100%;box-sizing:border-box;margin:0;padding:.75rem .9rem;font:inherit;font-size:1rem;line-height:1.4;color:inherit;background:#fff;border:1px solid rgba(0,0,0,.2);border-radius:8px}
 .cf-form ::placeholder{opacity:.5}
+.cf-form select{display:block;width:100%;box-sizing:border-box;margin:0;padding:.75rem .9rem;font:inherit;font-size:1rem;line-height:1.4;color:inherit;background:#fff;border:1px solid rgba(0,0,0,.2);border-radius:8px}
+.cf-form [hidden]{display:none!important}
 .cf-form textarea{min-height:9rem;resize:vertical}
-.cf-form input:focus,.cf-form textarea:focus{outline:2px solid var(--t-accent,#8a6400);outline-offset:1px}
+.cf-form input:focus,.cf-form textarea:focus,.cf-form select:focus{outline:2px solid var(--t-accent,#8a6400);outline-offset:1px}
 .cf-form .cf-btn{display:block;width:100%;margin:1.5rem 0 0;padding:1rem 1.5rem;border:0;border-radius:8px;background:var(--t-accent,#8a6400);color:#fff;font-size:1.05rem;font-weight:700;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
 .cf-form .cf-btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
 .cf-form .cf-btn:active{transform:translateY(0)}
@@ -68,6 +70,23 @@ permalink: /contatti/
     <input type="tel" id="cf-tel" name="telefono" maxlength="30" autocomplete="tel" placeholder="+39 ...">
   </div>
   <div class="cf-campo">
+    <label for="cf-prov">Provincia</label>
+    <select id="cf-prov" name="provincia" required>
+      <option value="">Seleziona la provincia</option>
+      <option value="Roma">Roma</option>
+      <option value="Viterbo">Viterbo</option>
+      <option value="Rieti">Rieti</option>
+      <option value="Latina">Latina</option>
+      <option value="Frosinone">Frosinone</option>
+      <option value="Altra provincia">Altra provincia</option>
+    </select>
+  </div>
+  <div class="cf-campo" id="cf-comune-box" hidden>
+    <label for="cf-comune">Comune</label>
+    <select id="cf-comune" name="comune"><option value="">Seleziona il comune</option></select>
+    <input type="text" id="cf-comune-txt" name="comune" maxlength="100" placeholder="Scrivi il comune e la provincia" hidden disabled>
+  </div>
+  <div class="cf-campo">
     <label for="cf-msg">Di cosa hai bisogno?</label>
     <textarea id="cf-msg" name="messaggio" rows="5" maxlength="3000" required placeholder="Raccontaci in due righe il tuo progetto: cosa vuoi ottenere e a che punto sei."></textarea>
   </div>
@@ -88,6 +107,30 @@ permalink: /contatti/
   var btn = document.getElementById('cf-btn');
   var ENDPOINT = "https://contatti-form.evabomboniere.workers.dev";
   var t0 = Date.now();
+  /* Provincia -> Comune: tendina a cascata. Il comune compare solo dopo aver scelto la provincia.
+     Elenco: comuni del Lazio per provincia (ISTAT). "Altra provincia" = il comune si scrive a mano. */
+  var COMUNI = {"Roma":["Affile","Agosta","Albano Laziale","Allumiere","Anguillara Sabazia","Anticoli Corrado","Anzio","Arcinazzo Romano","Ardea","Ariccia","Arsoli","Artena","Bellegra","Bracciano","Camerata Nuova","Campagnano di Roma","Canale Monterano","Canterano","Capena","Capranica Prenestina","Carpineto Romano","Casape","Castel Gandolfo","Castel Madama","Castel San Pietro Romano","Castelnuovo di Porto","Cave","Cerreto Laziale","Cervara di Roma","Cerveteri","Ciampino","Ciciliano","Cineto Romano","Civitavecchia","Civitella San Paolo","Colleferro","Colonna","Fiano Romano","Filacciano","Fiumicino","Fonte Nuova","Formello","Frascati","Gallicano nel Lazio","Gavignano","Genazzano","Genzano di Roma","Gerano","Gorga","Grottaferrata","Guidonia Montecelio","Jenne","Labico","Ladispoli","Lanuvio","Lariano","Licenza","Magliano Romano","Mandela","Manziana","Marano Equo","Marcellina","Marino","Mazzano Romano","Mentana","Monte Compatri","Monte Porzio Catone","Monteflavio","Montelanico","Montelibretti","Monterotondo","Montorio Romano","Moricone","Morlupo","Nazzano","Nemi","Nerola","Nettuno","Olevano Romano","Palestrina","Palombara Sabina","Percile","Pisoniano","Poli","Pomezia","Ponzano Romano","Riano","Rignano Flaminio","Riofreddo","Rocca Canterano","Rocca di Cave","Rocca di Papa","Rocca Priora","Rocca Santo Stefano","Roccagiovine","Roiate","Roma","Roviano","Sacrofano","Sambuci","San Cesareo","San Gregorio da Sassola","San Polo dei Cavalieri","San Vito Romano","Sant'Angelo Romano","Sant'Oreste","Santa Marinella","Saracinesco","Segni","Subiaco","Tivoli","Tolfa","Torrita Tiberina","Trevignano Romano","Vallepietra","Vallinfreda","Valmontone","Velletri","Vicovaro","Vivaro Romano","Zagarolo"],"Viterbo":["Acquapendente","Arlena di Castro","Bagnoregio","Barbarano Romano","Bassano in Teverina","Bassano Romano","Blera","Bolsena","Bomarzo","Calcata","Canepina","Canino","Capodimonte","Capranica","Caprarola","Carbognano","Castel Sant'Elia","Castiglione in Teverina","Celleno","Cellere","Civita Castellana","Civitella d'Agliano","Corchiano","Fabrica di Roma","Faleria","Farnese","Gallese","Gradoli","Graffignano","Grotte di Castro","Ischia di Castro","Latera","Lubriano","Marta","Montalto di Castro","Monte Romano","Montefiascone","Monterosi","Nepi","Onano","Oriolo Romano","Orte","Piansano","Proceno","Ronciglione","San Lorenzo Nuovo","Soriano nel Cimino","Sutri","Tarquinia","Tessennano","Tuscania","Valentano","Vallerano","Vasanello","Vejano","Vetralla","Vignanello","Villa San Giovanni in Tuscia","Viterbo","Vitorchiano"],"Rieti":["Accumoli","Amatrice","Antrodoco","Ascrea","Belmonte in Sabina","Borbona","Borgo Velino","Borgorose","Cantalice","Cantalupo in Sabina","Casaprota","Casperia","Castel di Tora","Castel Sant'Angelo","Castelnuovo di Farfa","Cittaducale","Cittareale","Collalto Sabino","Colle di Tora","Collegiove","Collevecchio","Colli sul Velino","Concerviano","Configni","Contigliano","Cottanello","Fara in Sabina","Fiamignano","Forano","Frasso Sabino","Greccio","Labro","Leonessa","Longone Sabino","Magliano Sabina","Marcetelli","Micigliano","Mompeo","Montasola","Monte San Giovanni in Sabina","Montebuono","Monteleone Sabino","Montenero Sabino","Montopoli di Sabina","Morro Reatino","Nespolo","Orvinio","Paganico Sabino","Pescorocchiano","Petrella Salto","Poggio Bustone","Poggio Catino","Poggio Mirteto","Poggio Moiano","Poggio Nativo","Poggio San Lorenzo","Posta","Pozzaglia Sabina","Rieti","Rivodutri","Rocca Sinibalda","Roccantica","Salisano","Scandriglia","Selci","Stimigliano","Tarano","Toffia","Torri in Sabina","Torricella in Sabina","Turania","Vacone","Varco Sabino"],"Latina":["Aprilia","Bassiano","Campodimele","Castelforte","Cisterna di Latina","Cori","Fondi","Formia","Gaeta","Itri","Latina","Lenola","Maenza","Minturno","Monte San Biagio","Norma","Pontinia","Ponza","Priverno","Prossedi","Rocca Massima","Roccagorga","Roccasecca dei Volsci","Sabaudia","San Felice Circeo","Santi Cosma e Damiano","Sermoneta","Sezze","Sonnino","Sperlonga","Spigno Saturnia","Terracina","Ventotene"],"Frosinone":["Acquafondata","Acuto","Alatri","Alvito","Amaseno","Anagni","Aquino","Arce","Arnara","Arpino","Atina","Ausonia","Belmonte Castello","Boville Ernica","Broccostella","Campoli Appennino","Casalattico","Casalvieri","Cassino","Castelliri","Castelnuovo Parano","Castro dei Volsci","Castrocielo","Ceccano","Ceprano","Cervaro","Colfelice","Colle San Magno","Collepardo","Coreno Ausonio","Esperia","Falvaterra","Ferentino","Filettino","Fiuggi","Fontana Liri","Fontechiari","Frosinone","Fumone","Gallinaro","Giuliano di Roma","Guarcino","Isola del Liri","Monte San Giovanni Campano","Morolo","Paliano","Pastena","Patrica","Pescosolido","Picinisco","Pico","Piedimonte San Germano","Piglio","Pignataro Interamna","Pofi","Pontecorvo","Posta Fibreno","Ripi","Rocca d'Arce","Roccasecca","San Biagio Saracinisco","San Donato Val di Comino","San Giorgio a Liri","San Giovanni Incarico","San Vittore del Lazio","Sant'Ambrogio sul Garigliano","Sant'Andrea del Garigliano","Sant'Apollinare","Sant'Elia Fiumerapido","Santopadre","Serrone","Settefrati","Sgurgola","Sora","Strangolagalli","Supino","Terelle","Torre Cajetani","Torrice","Trevi nel Lazio","Trivigliano","Vallecorsa","Vallemaio","Vallerotonda","Veroli","Vicalvi","Vico nel Lazio","Villa Latina","Villa Santa Lucia","Villa Santo Stefano","Viticuso"]};
+  var selProv = document.getElementById('cf-prov');
+  var boxCom = document.getElementById('cf-comune-box');
+  var selCom = document.getElementById('cf-comune');
+  var txtCom = document.getElementById('cf-comune-txt');
+  function aggiornaComune() {
+    var p = selProv.value;
+    selCom.innerHTML = '<option value="">Seleziona il comune</option>';
+    if (!p) { boxCom.hidden = true; selCom.required = false; txtCom.required = false; return; }
+    boxCom.hidden = false;
+    if (COMUNI[p]) {
+      COMUNI[p].forEach(function (c) { var o = document.createElement('option'); o.value = c; o.textContent = c; selCom.appendChild(o); });
+      selCom.hidden = false; selCom.disabled = false; selCom.required = true;
+      txtCom.hidden = true; txtCom.disabled = true; txtCom.required = false;
+    } else {
+      selCom.hidden = true; selCom.disabled = true; selCom.required = false;
+      txtCom.hidden = false; txtCom.disabled = false; txtCom.required = true;
+    }
+  }
+  selProv.addEventListener('change', aggiornaComune);
+  form.addEventListener('reset', function () { setTimeout(aggiornaComune, 0); });
+
   /* notifica in alto: "Invio in corso" resta finche' non c'e' l'esito; successo ed errori spariscono dopo 4 secondi (cambia 4000) */
   var tm = null;
   function mostra(m, ok, fisso) {
@@ -122,14 +165,20 @@ permalink: /contatti/
 
   form.addEventListener('submit', function (ev) {
     ev.preventDefault();
-    if (!form.checkValidity()) { mostra('Compila nome, email e messaggio.', false); return; }
+    if (!form.checkValidity()) { mostra('Compila nome, email, provincia, comune e messaggio.', false); return; }
     btn.disabled = true; mostra('Invio in corso...', true, true);
     token().then(function (tk) {
       if (!tk) { mostra('Verifica non riuscita. Riprova.', false); btn.disabled = false; return; }
       var d = new URLSearchParams(new FormData(form));
       d.set('altcha', tk);
       var tel = (form.telefono.value || '').trim();
-      if (tel) { d.set('messaggio', (d.get('messaggio') || '') + '\n\nTelefono: ' + tel); }
+      /* il worker gira in email il campo messaggio: provincia, comune e telefono vanno scritti li' dentro */
+      var prov = form.provincia.value, com = (selCom.disabled ? txtCom.value : selCom.value).trim();
+      var extra = [];
+      if (tel) extra.push('Telefono: ' + tel);
+      extra.push('Provincia: ' + prov);
+      extra.push('Comune: ' + com);
+      d.set('messaggio', (d.get('messaggio') || '') + '\n\n' + extra.join('\n'));
       d.set('t', String(t0));
       d.set('tipo', 'contatto-web');
       d.set('sito', location.hostname);
