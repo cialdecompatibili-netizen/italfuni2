@@ -126,3 +126,8 @@ a.nv__dd-item.active, a.nv__dd-item.active:visited, a.nv__dd-item.active:hover {
 .nv__head { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--t-accent, #8a6400); padding: .3rem 1rem .4rem; margin-bottom: .2rem; border-bottom: 2px solid #efbb20; }
 .nv__dd--wide .nv__col .nv__dd-item { padding: .38rem 1rem; font-size: .9rem; line-height: 1.35; }
 @media (max-width: 767.98px) { .nv__col { margin-bottom: .4rem; } .nv__head { padding-left: .9rem; } .nv__dd--wide > .nv__dd-item:first-child { text-align: left; } }
+
+/* 29/11/2026: voce Contatti evidenziata stile evidenziatore giallo (desktop e mobile) */
+.nv__link[href$="/contatti/"] { background: linear-gradient(transparent 12%, #ffe94d 12%, #ffe94d 88%, transparent 88%); color: #111 !important; font-weight: 700; border-radius: 3px; padding-left: .6rem; padding-right: .6rem; }
+.nv__link[href$="/contatti/"]:hover { background: linear-gradient(transparent 5%, #ffd800 5%, #ffd800 95%, transparent 95%); }
+@media (max-width: 63.99em) { .nv__panel .nv__link[href$="/contatti/"] { display: inline-block; margin: .25rem .75rem; } }

@@ -10,15 +10,15 @@ share: false
 ---
 
 <style>
-.blog-list { list-style: none; padding: 0; margin: 2em 0 0; }
+.blog-list { list-style: none; padding: 0; margin: 1em 0 0; }
 
 .blog-item {
   position: relative; /* serve al link che copre tutta la card */
   display: flex;
-  gap: 2.6rem;
+  gap: 1.2rem;
   align-items: flex-start;
-  padding: 1.6rem;
-  margin: 0 0 1.2rem;
+  padding: 0.85rem 1rem;
+  margin: 0 0 0.7rem;
   border: 1px solid #e8e8e8;
   border-radius: 12px;
   background: #fff;
@@ -39,8 +39,8 @@ share: false
 
 .blog-img {
   flex-shrink: 0;
-  width: 220px;
-  height: 155px;
+  width: 170px;
+  height: 115px;
   overflow: hidden;
   background: #f5f5f5;
 }
@@ -52,7 +52,7 @@ share: false
   font-size: 22px; color: #ccc;
 }
 
-.blog-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.6rem; }
+.blog-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.3rem; }
 
 /* PILL CATEGORIA */
 .blog-cats { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -88,8 +88,8 @@ share: false
 
 .blog-excerpt {
   font-size: clamp(0.9rem, 1.5vw, 1.05rem);
-  font-weight: 300; color: #888; line-height: 1.9;
-  display: -webkit-box; -webkit-line-clamp: 3;
+  font-weight: 300; color: #888; line-height: 1.5;
+  display: -webkit-box; -webkit-line-clamp: 2;
   -webkit-box-orient: vertical; overflow: hidden;
 }
 
@@ -99,7 +99,7 @@ share: false
 .blog-footer {
   display: flex; align-items: center; justify-content: space-between;
   flex-wrap: wrap; gap: 0.5rem;
-  margin-top: 0.4rem;
+  margin-top: 0.1rem;
 }
 
 .blog-tags { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -131,8 +131,8 @@ share: false
 }
 
 @media (max-width: 640px) {
-  .blog-item { flex-direction: column; gap: 1.2rem; padding: 1.1rem; }
-  .blog-img { width: 100%; height: 200px; }
+  .blog-item { flex-direction: column; gap: 0.6rem; padding: 0.8rem; }
+  .blog-img { width: 100%; height: 150px; }
   .blog-footer { flex-direction: column; align-items: flex-start; }
 }
 </style>
