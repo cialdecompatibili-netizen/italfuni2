@@ -5,10 +5,10 @@ redirect_from:
 layout: single
 in_home: false
 title: "Ristrutturazione e manutenzione tetto Roma"
-seo_title: "Rifacimento e riparazione tetti a Roma, senza ponteggi"
+seo_title: "Rifacimento tetti Roma: riparazione e impermeabilizzazione"
 citta: "Roma"
 excerpt: "Rifacimento e manutenzione tetti a Roma e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
-seo_description: "Rifacimento, riparazione e impermeabilizzazione di tetti a Roma, anche condominiali. Su fune, senza ponteggi. Sopralluogo gratuito e preventivo."
+seo_description: "Rifacimento tetto a Roma, riparazione di infiltrazioni e impermeabilizzazione, anche condominiali. Su fune, senza ponteggi. 3 foto su WhatsApp."
 categories:
   - servizi
 faq:
@@ -102,6 +102,12 @@ Se gestisci un condominio ti mandiamo un preventivo scritto da portare in assemb
 Ti abbiamo convinto? Allora chiama senza impegno per **un preventivo gratuito al 100%**. Rimarrai stupito dalla nostra professionalità e dal rapporto qualità-prezzo!
 
 Per una panoramica completa leggi anche la pagina [rifacimento e manutenzione tetti]({{ '/servizi/ristrutturazione-tetto/' | relative_url }}).
+
+## Guide utili
+
+- [Riparazione tetto: infiltrazioni, tegole e guaina, cosa fare]({{ '/guide/riparazione-tetto-infiltrazioni-tegole-guaina-cosa-fare/' | relative_url }})
+- [Rifacimento tetto condominiale: delibera, maggioranze e detrazioni]({{ '/guide/rifacimento-tetto-condominiale-delibera-maggioranze-e-detrazioni/' | relative_url }})
+- [Impermeabilizzazione del tetto: quando farla e che bonus ci sono]({{ '/guide/impermeabilizzazione-tetto-costo-quando-farla-e-che-bonus-ci-sono/' | relative_url }})
 
 ## Altri servizi a Roma e provincia
 

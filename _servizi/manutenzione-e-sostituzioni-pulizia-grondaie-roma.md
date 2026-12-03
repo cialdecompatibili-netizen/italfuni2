@@ -109,6 +109,12 @@ Palazzi del centro, condomini, ville e edifici in vie strette o cortili interni 
 - [Pulizia grondaie: quanto costa, ogni quanto farla e quando conviene su fune]({{ '/guide/pulizia-grondaie-quanto-costa-ogni-quanto-farla-e-quando-conviene-su-fune/' | relative_url }})
 - [Grondaie: riparazione, sostituzione o rifacimento senza ponteggi]({{ '/guide/grondaie-riparazione-sostituzione-rifacimento-senza-ponteggi/' | relative_url }})
 
+## Guide utili
+
+- [Sostituzione grondaie: da cosa dipende il costo, detrazioni e chi paga]({{ '/guide/sostituzione-grondaie-costo-detrazioni-e-chi-paga-in-condominio/' | relative_url }})
+- [Riparazione grondaie in rame, lamiera e PVC: quando conviene]({{ '/guide/riparazione-grondaie-in-rame-lamiera-pvc-quando-conviene/' | relative_url }})
+- [Pulizia grondaie: ogni quanto farla e quando conviene su fune]({{ '/guide/pulizia-grondaie-quanto-costa-ogni-quanto-farla-e-quando-conviene-su-fune/' | relative_url }})
+
 ## Altri servizi a Roma e provincia
 
 - [Vedi un lavoro di pulizia grondaie su fune]({{ '/progetti/pulizia-grondaie-roma/' | relative_url }})
