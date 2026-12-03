@@ -34,6 +34,10 @@ Sito Jekyll su GitHub Pages: https://cialdecompatibili-netizen.github.io/edilext
 ## Regola di design (da Mirco, ottobre 2026)
 - MAI bordi laterali colorati (border-left verde oliva o simili) su box, citazioni, avvisi, strisce CTA: sembrano fatti da un'IA. Nessuna barretta colorata a sinistra, mai. Usare box puliti con sfondo leggero o bordo uniforme.
 
+## Regola parole vietate (da Mirco, 3 dicembre 2026)
+- MAI scrivere "edilizia acrobatica" ne' nomi di aziende concorrenti (Edilizia Acrobatica, Acrobatica, EdiliziAcrobatica) in pagine, guide, titoli, meta, FAQ, alt: e' un'altra ditta, la concorrenza, non e' per Italfuni. Anche se compare nelle ricerche di Search Console, non va usata. Termini nostri: "edilizia su fune", "lavori su fune", "lavori su corda".
+- Prima di pubblicare: cercare "acrobatic" nel repo; deve restare solo nelle note interne sul concorrente.
+
 ## Blog, categorie e pagine servizio (aggiornato 29/11/2026)
 - Blog: tutto in `_includes/blog-lista.html` (barra argomenti + card), usato da `_pages/blog.md` e da `_pages/cat-*.md` (una per argomento, URL `/blog/<argomento>/`). Le istruzioni per aggiungere un argomento sono nel commento in cima all'include.
 - Articoli: categorie = `guide` + un argomento. Ogni post ha `permalink: /guide/<slug>/` esplicito perche' il permalink globale e' `/:categories/:title/` (cambiare categorie senza permalink romperebbe gli URL).
