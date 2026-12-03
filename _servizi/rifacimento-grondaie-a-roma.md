@@ -5,10 +5,11 @@ redirect_from:
 layout: single
 in_home: false
 title: "Rifacimento grondaie a Roma su fune, senza ponteggi"
+seo_title: "Rifacimento grondaie a Roma senza ponteggi - Italfuni"
 citta: "Roma"
 foto: "grondaie-su-fune-italfuni"
 excerpt: "Rifacimento grondaie a Roma su fune, senza ponteggi: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
-seo_description: "Rifacimento grondaie a Roma e provincia su fune, senza ponteggio: sostituzione di grondaie e pluviali anche in condominio. Sopralluogo e preventivo gratuito su WhatsApp."
+seo_description: "Rifacimento grondaie e canali di gronda a Roma e provincia su fune, senza ponteggio: sostituzione di grondaie e pluviali anche in condominio. Preventivo gratuito."
 categories:
   - servizi
 faq:
@@ -46,7 +47,24 @@ Quando la grondaia è corrosa, forata o con pendenze sbagliate, le riparazioni c
 
 Se il danno è in un punto solo basta spesso una riparazione. Se la grondaia è rovinata in più tratti, il rifacimento evita infiltrazioni e interventi ripetuti.
 
+<!-- RINFORZO-CLUSTER (dic 2026) -->
+## Rifacimento canali di gronda: materiali a confronto
+
+- **Rame**: molto durevole e dall'aspetto pregiato, ma più costoso. Tipico degli edifici storici del centro.
+- **Alluminio**: leggero, non arrugginisce, ampia scelta di colori.
+- **Acciaio zincato o preverniciato**: soluzione economica e resistente, da controllare nel tempo nei punti graffiati.
+
+Scegliamo insieme in base a edificio, budget e aspetto. Nel preventivo trovi il materiale indicato per ogni voce.
+
+## Rifacimento grondaie in condominio
+
+Per presentare il lavoro in assemblea ti mandiamo un **preventivo scritto** con metri di canale, pluviali, materiale, tempi e cosa è compreso. Lavoriamo su fune, quindi nessun ponteggio da montare e nessuna occupazione di suolo.
+
+## Quando conviene rifare e quando riparare
+
+Se i problemi sono ripetuti e in più punti, il rifacimento evita interventi continui. Se il danno è in un punto solo, spesso basta una riparazione. Per capire quale caso è il tuo leggi la guida su [riparazione, sostituzione o rifacimento senza ponteggi]({{ '/guide/grondaie-riparazione-sostituzione-rifacimento-senza-ponteggi/' | relative_url }}) e quella su [quanto costa la pulizia delle grondaie]({{ '/guide/pulizia-grondaie-quanto-costa-ogni-quanto-farla-e-quando-conviene-su-fune/' | relative_url }}).
+
 ## Per saperne di più
 
-- [Pulizia, manutenzione e sostituzione grondaie a Roma]({{ '/manutenzione-e-sostituzioni-pulizia-grondaie-roma/' | relative_url }})
+- [Pulizia, riparazione e sostituzione grondaie a Roma]({{ '/manutenzione-e-sostituzioni-pulizia-grondaie-roma/' | relative_url }})
 - [Riparazione e pulizia grondaie]({{ '/servizi/manutenzione-e-sostituzione-grondaie/' | relative_url }})

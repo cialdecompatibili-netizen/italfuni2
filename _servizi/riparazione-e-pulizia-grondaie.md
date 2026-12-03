@@ -87,3 +87,13 @@ Con questi tre elementi capiamo già se serve un sopralluogo o se basta un inter
 - [Grondaie a Frosinone]({{ '/pulizia-e-riparazione-grondaie-su-fune-a-frosinone/' | relative_url }})
 
 **Approfondimento:** [Grondaie: riparazione, sostituzione o rifacimento senza ponteggi]({{ '/guide/grondaie-riparazione-sostituzione-rifacimento-senza-ponteggi/' | relative_url }})
+
+<!-- RINFORZO-CLUSTER (dic 2026): pagina hub regionale; le pagine citta' sono quelle che devono posizionarsi sulle ricerche locali -->
+## Pulizia e riparazione grondaie: dove lavoriamo
+
+Questa è la panoramica del servizio. Per prezzi, tempi e foto della tua zona scegli la pagina dedicata:
+
+- [Roma e provincia]({{ '/manutenzione-e-sostituzioni-pulizia-grondaie-roma/' | relative_url }})
+- [Rifacimento grondaie a Roma]({{ '/rifacimento-grondaie-a-roma/' | relative_url }})
+
+Approfondimenti: [quanto costa la pulizia delle grondaie]({{ '/guide/pulizia-grondaie-quanto-costa-ogni-quanto-farla-e-quando-conviene-su-fune/' | relative_url }}) e [riparazione, sostituzione o rifacimento senza ponteggi]({{ '/guide/grondaie-riparazione-sostituzione-rifacimento-senza-ponteggi/' | relative_url }}).

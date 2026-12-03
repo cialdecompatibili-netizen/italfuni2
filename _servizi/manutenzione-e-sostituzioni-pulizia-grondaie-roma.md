@@ -4,11 +4,11 @@ redirect_from:
   - /servizi/manutenzione-e-sostituzioni-pulizia-grondaie-roma/
 layout: single
 in_home: false
-title: "Manutenzione, sostituzioni e pulizia grondaie a Roma"
-seo_title: "Pulizia grondaie a Roma senza ponteggi: sopralluogo gratis"
+title: "Pulizia, riparazione e sostituzione grondaie a Roma"
+seo_title: "Grondaie a Roma: pulizia, riparazione e sostituzione su fune"
 citta: "Roma"
-excerpt: "Pulizia, riparazione e sostituzione grondaie a Roma e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
-seo_description: "Pulizia grondaie a Roma e provincia su fune, senza ponteggi né cestelli. Sopralluogo gratuito: mandaci 3 foto su WhatsApp e ricevi un preventivo chiaro."
+excerpt: "Pulizia, riparazione, sostituzione e rifacimento grondaie a Roma e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
+seo_description: "Pulizia, riparazione e sostituzione grondaie a Roma e provincia su fune, senza ponteggi né cestelli. Sopralluogo gratuito: 3 foto su WhatsApp e preventivo chiaro."
 categories:
   - servizi
 faq:
@@ -30,6 +30,12 @@ faq:
     a: "Segnali tipici: acqua che trabocca o cola lungo la facciata, macchie di umidità sotto la gronda, erba o piante nel canale, giunti che perdono, tratti che si staccano. Mandaci qualche foto su WhatsApp e ti diciamo se basta una pulizia, serve una riparazione o conviene rifare i tratti rovinati."
   - q: "Fate pulizia grondaie anche nella mia zona?"
     a: "Lavoriamo a Roma e in tutta la provincia. Scrivici l'indirizzo su WhatsApp e ti confermiamo subito se la tua zona è coperta e quando possiamo fare il sopralluogo."
+  - q: "Riparate le grondaie a Roma anche nei condomini?"
+    a: "Sì. Lavoriamo su palazzi e condomini di Roma e provincia, anche a molti piani, senza ponteggio. Per l'assemblea ti mandiamo un preventivo scritto con le voci distinte: cosa si pulisce, cosa si ripara, cosa si sostituisce."
+  - q: "Quanto costa rifare o sostituire le grondaie a Roma?"
+    a: "Dipende da metri di canale, altezza, numero di pluviali, materiale scelto e stato dell'esistente. Non esiste una cifra uguale per tutti: dopo il sopralluogo gratuito ricevi un preventivo scritto e chiaro."
+  - q: "Quanto tempo serve per sostituire una grondaia?"
+    a: "Dipende da lunghezza, altezza e numero di pluviali. Nel preventivo ti indichiamo i tempi previsti. Con pioggia, vento forte o ghiaccio rimandiamo per sicurezza."
 ---
 
 ![Manutenzione, sostituzioni e pulizia grondaie a Roma]({{ '/assets/foto/pulizia-grondaie-su-fune-italfuni.jpg' | relative_url }})
@@ -75,6 +81,33 @@ Gli interventi potranno essere eseguiti in un qualunque periodo dell’anno, sal
 Quindi se stai cercando esperti di questo settore sei nel posto giusto. Chiedici un **preventivo assolutamente gratuito e senza impegno**!
 
 Per una panoramica completa leggi anche la pagina [pulizia, riparazione e sostituzione grondaie]({{ '/servizi/manutenzione-e-sostituzione-grondaie/' | relative_url }}).
+
+<!-- RINFORZO-CLUSTER (dic 2026): sezioni aggiunte per le ricerche riparazione/sostituzione/rifacimento grondaie Roma -->
+## Riparazione, sostituzione o rifacimento: come scegliere
+
+Non sempre serve rifare tutto. Dopo il sopralluogo ti diciamo qual è la strada più economica nel tempo:
+
+- **Pulizia**: il canale è intasato ma integro, con giunti e pendenze a posto.
+- **Riparazione**: un tratto forato, un giunto aperto, staffe allentate. Si interviene solo sul punto.
+- **Sostituzione di tratti**: corrosione in un'area limitata, pluviale ammaccato o staccato.
+- **Rifacimento completo**: corrosione in più punti, pendenze sbagliate, giunzioni che cedono di continuo. Vedi la pagina sul [rifacimento grondaie a Roma]({{ '/rifacimento-grondaie-a-roma/' | relative_url }}).
+
+## Sostituzione grondaie senza ponteggio: come funziona
+
+1. **Sopralluogo gratuito** o foto su WhatsApp: valutiamo canali, pluviali e punti di ancoraggio in copertura.
+2. **Accesso su doppia fune**, senza ponteggio, senza piattaforma sul marciapiede e senza occupazione di suolo pubblico.
+3. **Smontaggio** dei tratti danneggiati e delle staffe da sostituire.
+4. **Montaggio** di canali e pluviali nel materiale scelto, con pendenze e giunti corretti.
+5. **Controllo finale** dello scarico e foto del lavoro eseguito.
+
+## A Roma, dove interveniamo
+
+Palazzi del centro, condomini, ville e edifici in vie strette o cortili interni dove un ponteggio o un cestello non trovano spazio. Se il lavoro è esteso e lungo, il ponteggio può restare la scelta giusta e te lo diciamo: leggi [ponteggio o fune]({{ '/guide/ponteggio-o-fune-come-scegliere-e-quanto-costa/' | relative_url }}).
+
+## Guide utili
+
+- [Pulizia grondaie: quanto costa, ogni quanto farla e quando conviene su fune]({{ '/guide/pulizia-grondaie-quanto-costa-ogni-quanto-farla-e-quando-conviene-su-fune/' | relative_url }})
+- [Grondaie: riparazione, sostituzione o rifacimento senza ponteggi]({{ '/guide/grondaie-riparazione-sostituzione-rifacimento-senza-ponteggi/' | relative_url }})
 
 ## Altri servizi a Roma e provincia
 
