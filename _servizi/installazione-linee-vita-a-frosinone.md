@@ -6,33 +6,53 @@ layout: single
 in_home: false
 title: "Installazione di linee vita su tetti e coperture a Frosinone"
 citta: "Frosinone"
-excerpt: "Installazione di linee vita su tetti e coperture a Frosinone: lavori su fune senza ponteggio, con sopralluogo e preventivo gratuito."
-seo_description: "Installazione di linee vita su tetti e coperture a Frosinone con lavori su fune, senza ponteggi. Sopralluogo e preventivo gratuito con Italfuni."
+seo_title: "Installazione linee vita a Frosinone: su fune, senza ponteggi"
+excerpt: "Installazione di linee vita su tetti e coperture a Frosinone e provincia: lavori su fune senza ponteggio, con documentazione, sopralluogo e preventivo gratuito."
+seo_description: "Installazione di linee vita su tetti e coperture a Frosinone, anche alte, su fune e senza ponteggi. Sopralluogo gratuito e preventivo su WhatsApp."
 categories:
   - servizi
 faq:
   - q: "Lavorate a Frosinone e in provincia?"
-    a: "Sì, operiamo a Frosinone e in tutta la provincia (Frosinone, Cassino, Alatri, Anagni, Ferentino). Compila il modulo con indirizzo e tipo di intervento: il sopralluogo è sempre gratuito."
-  - q: "Ogni quanto va verificata la linea vita?"
-    a: "La verifica va fatta periodicamente secondo le indicazioni del fabbricante e le norme. Offriamo anche il servizio di verifica periodica."
+    a: "Sì, operiamo a Frosinone e in tutta la provincia (Frosinone, Cassino, Alatri, Anagni, Ferentino). Mandaci su WhatsApp due o tre foto del tetto e l'indirizzo: il sopralluogo è sempre gratuito."
+  - q: "Quanto costa installare una linea vita?"
+    a: "Dipende dalla lunghezza del sistema, dal numero di ancoraggi, dal tipo di copertura e da quanto è accessibile il tetto. Dopo un sopralluogo gratuito ti diamo un preventivo scritto, con prezzo e tempi."
   - q: "Serve per ogni tetto?"
-    a: "Dipende dal tipo di copertura e dalle norme regionali. Con il sopralluogo ti diciamo se è obbligatoria nel tuo caso."
+    a: "Dipende dal tipo di copertura e dalle norme regionali. Con il sopralluogo ti diciamo se è obbligatoria nel tuo caso e quale sistema è adatto."
+  - q: "Serve il ponteggio per installarla?"
+    a: "No. Lavoriamo su fune e montiamo gli ancoraggi anche su coperture alte o complesse, senza ponteggio: meno ingombro, meno burocrazia e meno costi."
+  - q: "Ogni quanto va verificata la linea vita?"
+    a: "La periodicità la indica il produttore del sistema e di norma non supera i due anni. Va fatta una verifica anche dopo una caduta. Offriamo anche il servizio di verifica periodica."
+  - q: "Cosa ricevo dopo l'installazione?"
+    a: "Ti consegniamo la documentazione dell'installazione e un report con foto del lavoro. Con quei documenti si pianifica la verifica periodica."
+  - q: "Potete adeguare una linea vita vecchia?"
+    a: "Sì. Vediamo lo stato dell'impianto esistente e ti diciamo se basta una verifica o se serve un adeguamento. Per i lavori in quota non vale la pena rischiare su un ancoraggio dubbio."
+  - q: "Come chiedo un preventivo?"
+    a: "Scrivici su WhatsApp con due o tre foto del tetto, l'indirizzo e chi deve salire (manutenzione, grondaia, pannelli, antenna): ti rispondiamo e fissiamo il sopralluogo gratuito."
 ---
 
-La linea vita permette di lavorare in quota in sicurezza ed è richiesta per chi accede al tetto per manutenzione. Progettiamo e installiamo i sistemi, poi li verifichiamo nel tempo.
+**Italfuni** progetta e installa **linee vita a Frosinone** e provincia: il sistema di ancoraggio permanente che permette di lavorare sul tetto in sicurezza. Lavoriamo su fune, senza ponteggio, poi consegniamo la documentazione e pianifichiamo le verifiche nel tempo.
 
 {% include servizio-cta.html tipo="mini" %}
 
 ## Linee vita a Frosinone: quando serve
 
-- tetti residenziali e condominiali
-- capannoni e coperture industriali
-- edifici nuovi o in ristrutturazione
-- adeguamento di impianti vecchi
+La linea vita serve a chiunque debba salire in copertura per manutenzione: pulire una grondaia, controllare i pannelli, intervenire su un camino o un'antenna. Tipicamente la installiamo su:
 
-## Perché su fune
+- tetti residenziali e condominiali;
+- capannoni e coperture industriali;
+- edifici nuovi o in ristrutturazione;
+- impianti vecchi da adeguare.
 
-Lavorando su fune montiamo gli ancoraggi anche su coperture alte o complesse, senza ponteggio. Dopo l'installazione si consegna la documentazione e si pianifica la verifica periodica.
+## Come si installa su fune
+
+Lavorando su fune raggiungiamo il punto di fissaggio anche su coperture alte o difficili, dove un ponteggio costerebbe troppo o non entrerebbe. Gli ancoraggi si montano sulla struttura giusta per il tipo di tetto, e al termine si prova e si documenta il lavoro.
+
+## Cosa include il lavoro
+
+- sopralluogo e scelta del sistema adatto alla copertura;
+- fornitura e montaggio di ancoraggi e linea;
+- documentazione dell'installazione e report con foto;
+- verifica periodica negli anni successivi, se la vuoi affidare a noi.
 
 ## Dove interveniamo
 
@@ -40,10 +60,35 @@ Lavoriamo a Frosinone e provincia: Frosinone, Cassino, Alatri, Anagni, Ferentino
 
 ## Come lavoriamo
 
-1. **Sopralluogo gratuito**: vediamo il punto da trattare e ti diciamo cosa serve.
+1. **Sopralluogo gratuito**: vediamo il tetto e ti diciamo cosa serve.
 2. **Preventivo chiaro**: prezzo e tempi scritti, senza sorprese.
 3. **Intervento su fune**: niente ponteggio, meno ingombro e meno costi.
-4. **Report con foto**: documentiamo il lavoro prima e dopo.
+4. **Documenti e report con foto**: ti lasciamo tutto per le verifiche future.
+
+## Quanto costa una linea vita
+
+Il prezzo cambia con la lunghezza del sistema, il numero di ancoraggi e l'accessibilità del tetto, quindi senza vedere la copertura non ha senso dare una cifra. Il modo più rapido è mandare una foto del tetto: dopo il sopralluogo il preventivo è scritto. Per capire da cosa dipende il prezzo leggi la guida [linea vita sul tetto: quanto costa]({{ '/guide/linea-vita-sul-tetto-quanto-costa-e-da-cosa-dipende-il-prezzo/' | relative_url }}).
+
+## Da leggere prima di decidere
+
+- [Linee vita: ogni quanto controllarle e cosa fare dopo una caduta]({{ '/guide/linee-vita-sul-tetto-ogni-quanto-controllare-e-cosa-fare-dopo-una-caduta/' | relative_url }})
+- [Ponteggio o fune: come scegliere e quanto costa]({{ '/guide/ponteggio-o-fune-come-scegliere-e-quanto-costa/' | relative_url }})
+- [Verifica periodica linee vita a Frosinone]({{ '/verifica-periodica-linee-vita-a-frosinone/' | relative_url }})
+
+## Non sei di Frosinone? Allora prova qui
+
+- [linee vita Roma]({{ '/installazione-linee-vita-a-roma/' | relative_url }})
+- [linee vita Viterbo]({{ '/installazione-linee-vita-a-viterbo/' | relative_url }})
+- [linee vita Rieti]({{ '/installazione-linee-vita-a-rieti/' | relative_url }})
+- [linee vita Latina]({{ '/installazione-linee-vita-a-latina/' | relative_url }})
+
+## Altri servizi a Frosinone e provincia
+
+- [Rifacimento e manutenzione tetto a Frosinone]({{ '/rifacimento-e-manutenzione-tetto-a-frosinone/' | relative_url }})
+- [Pulizia e riparazione grondaie a Frosinone]({{ '/pulizia-e-riparazione-grondaie-su-fune-a-frosinone/' | relative_url }})
+- [Pulizia vetri a Frosinone]({{ '/pulizia-vetri-frosinone/' | relative_url }})
+- [Potatura alberi a Frosinone]({{ '/potatura-alberi-frosinone/' | relative_url }})
+- [Tutti i servizi a Frosinone e provincia]({{ '/servizi/provincia/frosinone/' | relative_url }})
 
 ## Per un preventivo veloce, compila il modulo
 
