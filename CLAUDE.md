@@ -46,3 +46,6 @@ Sito Jekyll su GitHub Pages: https://cialdecompatibili-netizen.github.io/edilext
 - Menu: voce Contatti evidenziata gialla in `assets/css/menu.css` (selettore per href).
 - Niente Jekyll locale (bundler fallisce): si verifica sul sito dopo la build GitHub Actions.
 - Foto guide generate con Gemini: `claudetemp\foto_guide_italfuni.py` (esempio di come collegarle ai post).
+
+## Prezzi (da Mirco, 3 dicembre 2026)
+- Non esistono prezzi da pubblicare e Mirco non li sa: non chiederli piu' e non scrivere cifre in euro ne' 'da X a Y'. Il preventivo si ottiene compilando il modulo contatti o mandando 3 foto su WhatsApp: nelle pagine spiegare da cosa dipende il prezzo e rimandare a quel modulo/WhatsApp.
