@@ -5,10 +5,10 @@ redirect_from:
 layout: single
 in_home: false
 title: "Ristrutturazione e manutenzione tetto Roma"
-seo_title: "Rifacimento tetti a Roma, anche condominiali: senza ponteggi"
+seo_title: "Rifacimento e riparazione tetti a Roma, senza ponteggi"
 citta: "Roma"
 excerpt: "Rifacimento e manutenzione tetti a Roma e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
-seo_description: "Rifacimento e ristrutturazione di tetti e coperture condominiali a Roma e provincia, con lavori su fune. Sopralluogo gratuito e preventivo chiaro su WhatsApp."
+seo_description: "Rifacimento, riparazione e impermeabilizzazione di tetti a Roma, anche condominiali. Su fune, senza ponteggi. Sopralluogo gratuito e preventivo su WhatsApp."
 categories:
   - servizi
 faq:

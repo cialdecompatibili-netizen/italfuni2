@@ -5,10 +5,10 @@ redirect_from:
 layout: single
 in_home: false
 title: "Potatura alberi a Rieti"
-seo_title: "Potatura alberi a Rieti: tree climbing su corda, anche alto fusto"
+seo_title: "Potatura alberi alto fusto a Rieti su corda, senza ponteggi"
 citta: "Rieti"
 excerpt: "Potatura alberi a Rieti e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
-seo_description: "Potatura alberi a Rieti e provincia, anche ad alto fusto, con tree climbing su corda e senza piattaforme. Sopralluogo gratuito e preventivo chiaro: scrivici su WhatsApp."
+seo_description: "Potatura alberi a Rieti anche ad alto fusto, con tree climbing su corda e senza piattaforme. Sopralluogo gratuito e preventivo chiaro su WhatsApp."
 categories:
   - servizi
 faq:

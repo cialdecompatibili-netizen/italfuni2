@@ -5,10 +5,10 @@ redirect_from:
 layout: single
 in_home: false
 title: "Pulizia vetri a Roma"
-seo_title: "Pulizia vetri e vetrate a Roma su fune, anche in quota"
+seo_title: "Pulizia vetri e vetrate a Roma: facciate e piani alti"
 citta: "Roma"
 excerpt: "Pulizia vetri e vetrate a Roma e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
-seo_description: "Pulizia vetri e vetrate a Roma e provincia anche in quota, su fune e senza ponteggi. Sopralluogo gratuito e preventivo chiaro su WhatsApp."
+seo_description: "Pulizia di vetri, vetrate e facciate continue a Roma e provincia, anche ai piani alti, su fune e senza ponteggi. Sopralluogo gratuito: 3 foto su WhatsApp."
 categories:
   - servizi
 faq:
