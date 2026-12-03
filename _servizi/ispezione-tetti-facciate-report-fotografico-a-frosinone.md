@@ -8,7 +8,7 @@ title: "Ispezione tetti e facciate su fune a Frosinone"
 citta: "Frosinone"
 foto: "ispezione-tetto-coppi-chiesa-su-fune-andrew-arancione"
 excerpt: "Vuoi sapere in che stato è il tetto o la facciata del tuo edificio a Frosinone? Facciamo l'ispezione su fune e ti consegniamo un report con foto, senza ponteggio."
-seo_description: "Ispezione di tetti e facciate con report fotografico a Frosinone e provincia, lavori su fune senza ponteggio. Sopralluogo e preventivo gratuito con Italfuni."
+seo_description: "Ispezione di tetti e facciate con report fotografico a Frosinone e provincia, lavori su fune senza ponteggio."
 categories:
   - servizi
 faq:

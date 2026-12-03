@@ -2,7 +2,7 @@
 layout: single
 title: "Lattoneria, ringhiere e trattamento ferri su fune"
 description: "Riparazione di grondaie e scossaline, trattamento di ferri e ringhiere arrugginiti."
-seo_description: "Lattoneria, ringhiere e trattamento ferri su fune, senza ponteggio: grondaie, scossaline e parapetti sistemati e protetti dalla ruggine. Sopralluogo gratuito."
+seo_description: "Lattoneria, ringhiere e trattamento ferri su fune, senza ponteggio: grondaie, scossaline e parapetti sistemati e protetti dalla ruggine."
 ordine: 28
 in_home: true
 foto: "ringhiera-ferro-battuto-scala"

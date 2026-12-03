@@ -8,7 +8,7 @@ title: "Installazione condizionatori su fune a Roma e provincia"
 seo_title: "Installazione condizionatori su fune a Roma, senza ponteggi"
 citta: "Roma"
 excerpt: "Installazione condizionatori su fune a Roma e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
-seo_description: "Installazione condizionatori a Roma e provincia su fune, senza ponteggi né piattaforme. Sopralluogo gratuito e preventivo chiaro: scrivici su WhatsApp con qualche foto."
+seo_description: "Installazione condizionatori a Roma e provincia su fune, senza ponteggi né piattaforme. Sopralluogo gratuito e preventivo chiaro: scrivici su WhatsApp."
 categories:
   - servizi
 faq:

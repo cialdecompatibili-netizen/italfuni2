@@ -6,7 +6,7 @@ layout: single
 title: "Riparazione, sostituzione e pulizia grondaie su fune"
 seo_title: "Riparazione e sostituzione grondaie senza ponteggi nel Lazio"
 description: "Pulizia e riparazione di grondaie e pluviali dall'alto, senza ponteggi."
-seo_description: "Riparazione, sostituzione e rifacimento di grondaie e pluviali senza ponteggi, su fune a Roma e nel Lazio. Sopralluogo gratuito e preventivo chiaro su WhatsApp."
+seo_description: "Riparazione, sostituzione e rifacimento di grondaie e pluviali senza ponteggi, su fune a Roma e nel Lazio."
 foto: "pulizia-gronda-su-fune-scala"
 ordine: 2
 in_home: true

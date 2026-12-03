@@ -9,7 +9,7 @@ seo_title: "Rifacimento grondaie a Roma senza ponteggi - Italfuni"
 citta: "Roma"
 foto: "grondaie-su-fune-italfuni"
 excerpt: "Rifacimento grondaie a Roma su fune, senza ponteggi: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
-seo_description: "Rifacimento grondaie e canali di gronda a Roma e provincia su fune, senza ponteggio: sostituzione di grondaie e pluviali anche in condominio. Preventivo gratuito."
+seo_description: "Rifacimento grondaie e canali di gronda a Roma e provincia su fune, senza ponteggio: sostituzione di grondaie e pluviali anche in condominio."
 categories:
   - servizi
 faq:

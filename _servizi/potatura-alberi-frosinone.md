@@ -8,7 +8,7 @@ title: "Potatura alberi a Frosinone"
 seo_title: "Potatura alberi a Frosinone su corda, senza ponteggi"
 citta: "Frosinone"
 excerpt: "Potatura alberi a Frosinone e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
-seo_description: "Potatura alberi a Frosinone e provincia con tree climbing su corda, anche dove i mezzi non arrivano. Sopralluogo gratuito e preventivo chiaro: scrivici su WhatsApp."
+seo_description: "Potatura alberi a Frosinone e provincia con tree climbing su corda, anche dove i mezzi non arrivano. Sopralluogo gratuito e preventivo chiaro: scrivici."
 categories:
   - servizi
 faq:

@@ -2,7 +2,7 @@
 layout: single
 title: "Installazione linee vita e sistemi di sicurezza su fune"
 description: "Montaggio di linee vita e ancoraggi certificati per lavorare in quota in sicurezza."
-seo_description: "Montaggio e installazione di linee vita e ancoraggi su tetti e coperture, eseguiti su fune con documentazione dell'intervento. Sopralluogo gratuito su WhatsApp."
+seo_description: "Montaggio e installazione di linee vita e ancoraggi su tetti e coperture, eseguiti su fune con documentazione dell'intervento."
 ordine: 6
 in_home: true
 categories:

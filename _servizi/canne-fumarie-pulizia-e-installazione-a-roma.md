@@ -8,7 +8,7 @@ title: "Canne fumarie a Roma: pulizia, controllo e installazione su fune"
 citta: "Roma"
 foto: "bonifica-comignolo-tetto-tuta-bianca"
 excerpt: "Canne fumarie a Roma: pulizia, controllo e installazione su fune: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
-seo_description: "Canne fumarie a Roma: pulizia, controllo e installazione su fune e provincia, su fune e senza ponteggio. Sopralluogo e preventivo gratuito su WhatsApp con Italfuni."
+seo_description: "Canne fumarie a Roma: pulizia, controllo e installazione su fune e provincia, su fune e senza ponteggio."
 categories:
   - servizi
 faq:

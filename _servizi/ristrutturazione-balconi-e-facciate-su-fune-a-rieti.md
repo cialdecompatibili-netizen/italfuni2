@@ -8,7 +8,7 @@ title: "Ristrutturazione balconi e facciate su fune a Rieti"
 seo_title: "Ristrutturazione balconi e facciate a Rieti su fune"
 citta: "Rieti"
 excerpt: "Ristrutturazione balconi e facciate a Rieti e provincia: lavori su fune senza ponteggi, con sopralluogo e preventivo gratuito."
-seo_description: "Ristrutturazione di balconi e facciate a Rieti e provincia su fune, senza ponteggi: meno costi e meno disagi. Sopralluogo gratuito e preventivo chiaro su WhatsApp."
+seo_description: "Ristrutturazione di balconi e facciate a Rieti e provincia su fune, senza ponteggi: meno costi e meno disagi."
 categories:
   - servizi
 faq:

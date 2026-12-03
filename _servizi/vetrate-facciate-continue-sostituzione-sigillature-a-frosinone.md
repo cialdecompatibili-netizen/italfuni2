@@ -7,7 +7,7 @@ in_home: false
 title: "Vetrate e facciate continue: sostituzione vetri e sigillature a Frosinone"
 citta: "Frosinone"
 excerpt: "Vetrate e facciate continue: sostituzione vetri e sigillature a Frosinone: lavori su fune senza ponteggio, con sopralluogo e preventivo gratuito."
-seo_description: "Vetrate e facciate continue: sostituzione vetri e sigillature a Frosinone con lavori su fune, senza ponteggi. Sopralluogo e preventivo gratuito con Italfuni."
+seo_description: "Vetrate e facciate continue: sostituzione vetri e sigillature a Frosinone con lavori su fune, senza ponteggi."
 categories:
   - servizi
 faq:

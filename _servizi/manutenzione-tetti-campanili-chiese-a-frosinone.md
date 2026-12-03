@@ -8,7 +8,7 @@ title: "Manutenzione tetti e campanili su fune a Frosinone"
 citta: "Frosinone"
 foto: "drone-tetto-chiesa-campanili-manutenzione"
 excerpt: "Hai una chiesa, un campanile o un edificio storico a Frosinone? La manutenzione su fune di tetti e cornicioni si fa senza ponteggio e con poco impatto sull'edificio."
-seo_description: "Manutenzione di tetti e campanili di chiese ed enti a Frosinone e provincia, lavori su fune senza ponteggio. Sopralluogo e preventivo gratuito con Italfuni."
+seo_description: "Manutenzione di tetti e campanili di chiese ed enti a Frosinone e provincia, lavori su fune senza ponteggio. Sopralluogo e preventivo gratuito."
 categories:
   - servizi
 faq:

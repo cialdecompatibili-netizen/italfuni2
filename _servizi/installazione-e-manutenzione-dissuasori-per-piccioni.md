@@ -5,7 +5,7 @@ redirect_from:
 layout: single
 title: "Installazione e manutenzione dissuasori per piccioni"
 description: "Installazione e manutenzione di sistemi anti-volatili su cornicioni, balconi e tetti."
-seo_description: "Installazione e manutenzione dissuasori per piccioni su fune, senza ponteggio: reti e sistemi anti-volatili su cornicioni, balconi e tetti, anche in condominio. Sopralluogo gratuito su WhatsApp."
+seo_description: "Installazione e manutenzione dissuasori per piccioni su fune, senza ponteggio: reti e sistemi anti-volatili su cornicioni, balconi e tetti."
 ordine: 5
 in_home: true
 foto: "operai-su-fune-cornicione-grondaia"
