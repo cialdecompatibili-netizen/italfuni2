@@ -4,8 +4,8 @@ author_profile: true
 title: "Grondaie: riparazione, sostituzione o rifacimento senza ponteggi"
 date: 2026-11-21
 excerpt: "Grondaia che perde, si stacca o trabocca: quando basta riparare, quando conviene sostituire un tratto e quando rifarla tutta. E come si lavora senza ponteggi."
-seo_title: "Grondaie senza ponteggi: riparare o rifare"
-seo_description: "Grondaia rotta? Quando riparare, sostituire un tratto o rifare tutto, e come si lavora su fune senza ponteggi. Sopralluogo gratuito."
+seo_title: "Sostituire o riparare grondaie senza ponteggi: guida"
+seo_description: "Grondaia rotta o che trabocca? Come scegliere tra riparare, sostituire un tratto o rifare tutto, e come si lavora su fune senza ponteggio."
 header:
   teaser: /assets/foto/blog-grondaie-senza-ponteggi.webp
 # NON TOGLIERE il permalink: fissa l'URL anche se si aggiungono categorie (vedi _includes/blog-lista.html)
