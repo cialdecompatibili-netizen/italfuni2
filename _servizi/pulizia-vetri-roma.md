@@ -26,6 +26,10 @@ faq:
     a: "Dipende da traffico, vicinanza di alberi o cantieri, esposizione e dal decoro che vuoi mantenere. Dopo il primo sopralluogo ti diciamo che cadenza ha senso per il tuo edificio."
   - q: "Pulite anche vetrate di edifici alti e facciate continue?"
     a: "Sì. Lavoriamo su doppia fune e raggiungiamo facciate e vetrate in quota senza ponteggio né piattaforma. Dipende dagli accessi e dalla struttura dell'edificio: dopo il sopralluogo ti diciamo come intervenire."
+  - q: "Fune, piattaforma o aste: quale conviene per pulire le vetrate?"
+    a: "Dipende dall'altezza e da quanto è accessibile la facciata. La fune conviene su facciate alte, vetrate continue e punti difficili da raggiungere, senza ponteggio né piattaforma sul marciapiede. Per vetri bassi possono bastare aste o una piattaforma. Dopo il sopralluogo ti diciamo quale costa meno."
+  - q: "Pulite anche vetrate di condomini, uffici e negozi?"
+    a: "Sì, lavoriamo su vetrate di condomini, uffici, negozi e capannoni a Roma e provincia. Mandaci su WhatsApp una foto dell'edificio e l'indirizzo: ti diciamo se serve un sopralluogo e ti diamo un preventivo scritto."
 ---
 
 ![Pulizia vetri roma]({{ '/assets/foto/pulizia-vetri-su-fune-italfuni-2.jpg' | relative_url }})
@@ -73,6 +77,14 @@ I nostri professionisti possono operare in tanti altri ambiti. La peculiarità d
 Hai ad esempio problemi con la tua **grondaia** e hai bisogno di **riparazioni o manutenzione**? Allora prova a leggere qui: [manutenzione, pulizia e sostituzione grondaia Roma e provincia]({{ '/pulizia-vetri-roma/' | relative_url }}).
 
 Se invece è il tuo tetto ad avere bisogno di un intervento ecco il servizio su misura per le tue esigenze: [riparazione tetti Roma]({{ '/pulizia-vetri-roma/' | relative_url }}).
+
+## Vetrate e facciate continue a Roma
+
+Pulire una vetrata in quota o una facciata continua non è come lavare una finestra: serve raggiungere ogni pannello in sicurezza, senza rigare il vetro e senza disturbare chi lavora dentro. Lavoriamo su fune, quindi niente ponteggio né piattaforma sul marciapiede, e possiamo intervenire anche dove un mezzo non arriva. Il prezzo cambia con superficie, altezza e accessibilità: dopo un sopralluogo gratuito ti diamo un preventivo scritto.
+
+- Per capire costi e frequenza leggi [pulizia vetri e vetrate: quanto costa e ogni quanto farla]({{ '/guide/pulizia-vetri-e-vetrate-quanto-costa-e-ogni-quanto-farla/' | relative_url }}).
+- Per scegliere il metodo leggi [pulizia vetrate in quota: fune, piattaforma o aste]({{ '/guide/pulizia-vetri-e-vetrate-in-quota-fune-piattaforma-o-aste/' | relative_url }}).
+- Se i problemi sono sigillature o vetri da sostituire, vedi [vetrate e facciate continue: sostituzione e sigillature a Roma]({{ '/vetrate-facciate-continue-sostituzione-sigillature-a-roma/' | relative_url }}).
 
 ### Non sei nella provincia di Roma allora prova qui
 
