@@ -1,4 +1,4 @@
-# Servizi eseguibili su fune (edilizia acrobatica)
+# Servizi eseguibili su fune (edilizia su fune)
 
 Aggiornato: 2026-11-05. Base: italfuni2 (125 servizi) ed edilextreme4 (70 servizi).
 Regola: primo sopralluogo SEMPRE GRATUITO. Argomento forte: niente ponteggio, costi e tempi ridotti.

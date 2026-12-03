@@ -5,15 +5,15 @@ layout: single
 title: "Edilizia su fune a Latina: lavori in quota senza ponteggi"
 permalink: /servizi/provincia/latina/
 description: "Tutti i servizi su fune a Latina e provincia: pulizia vetri, grondaie, tetti, facciate e altro. Sopralluogo e preventivo gratuito."
-seo_title: "Edilizia su fune e acrobatica a Latina: senza ponteggi"
-seo_description: "Edilizia su fune (acrobatica) a Latina e provincia: tetti, grondaie, facciate, vetri e linee vita senza ponteggi. Sopralluogo gratuito su WhatsApp."
+seo_title: "Edilizia su fune a Latina: lavori in quota senza ponteggi"
+seo_description: "Edilizia su fune a Latina e provincia: tetti, grondaie, facciate, vetri e linee vita senza ponteggi. Sopralluogo gratuito su WhatsApp."
 author_profile: false
 classes: wide
 faq:
   - q: "Cos'è l'edilizia su fune?"
     a: "È il modo di eseguire lavori edili e di manutenzione in quota calandosi dall'alto su doppia fune, con imbracatura e attrezzatura certificata, senza ponteggi, impalcature o piattaforme aeree."
-  - q: "L'edilizia acrobatica è la stessa cosa?"
-    a: "Sì, sono due nomi per lo stesso modo di lavorare: operatori addestrati che si muovono su corda lungo facciate, tetti e coperture. Noi la chiamiamo edilizia su fune."
+  - q: "Lavori su fune e lavori su corda sono la stessa cosa?"
+    a: "Sì, sono due modi di chiamare lo stesso lavoro: operatori addestrati che si muovono su corda lungo facciate, tetti e coperture. Noi la chiamiamo edilizia su fune."
   - q: "Lavorate a Latina e in provincia?"
     a: "Sì, operiamo a Latina e in tutta la provincia (Latina, Aprilia, Terracina, Formia, Sabaudia). Mandaci su WhatsApp due o tre foto e l'indirizzo: ti diciamo se serve un sopralluogo, sempre gratuito."
   - q: "Quali lavori si possono fare su fune?"
@@ -34,7 +34,7 @@ faq:
 {%- for s in pg -%}{%- unless s.slug contains 'pulizia-vetri' -%}{%- assign resto = resto | push: s -%}{%- endunless -%}{%- endfor -%}
 {%- assign lista = lista | concat: resto -%}
 
-**Italfuni** fa **edilizia su fune**, quella che molti chiamano anche **edilizia acrobatica**, a **Latina e in tutta la provincia**: lavori in quota su corda, senza ponteggi, impalcature né piattaforme. Scegli il servizio che ti serve, oppure mandaci su WhatsApp due foto e l'indirizzo: ti diciamo se serve un sopralluogo e ti diamo un preventivo gratuito.
+**Italfuni** fa **edilizia su fune**, chiamata anche **lavori su corda**, a **Latina e in tutta la provincia**: lavori in quota su corda, senza ponteggi, impalcature né piattaforme. Scegli il servizio che ti serve, oppure mandaci su WhatsApp due foto e l'indirizzo: ti diciamo se serve un sopralluogo e ti diamo un preventivo gratuito.
 
 {% include servizio-cta.html tipo="mini" %}
 

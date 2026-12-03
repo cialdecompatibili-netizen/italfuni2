@@ -3,7 +3,7 @@ layout: single
 author_profile: true
 title: "Lavori su fune: quanto costano? Costo orario, al metro quadro o a preventivo"
 date: 2026-12-03
-excerpt: "Edilizia su fune (o acrobatica): perché non esiste un prezzo orario fisso, da cosa dipende il costo e come confrontare due preventivi senza farsi ingannare."
+excerpt: "Edilizia su fune: perché non esiste un prezzo orario fisso, da cosa dipende il costo e come confrontare due preventivi senza farsi ingannare."
 seo_title: "Lavori su fune: quanto costano - Italfuni"
 seo_description: "Quanto costano i lavori su fune? Costo orario, al mq o a corpo: cosa incide sul prezzo e come confrontare i preventivi. Sopralluogo gratuito su fune."
 header:
@@ -15,7 +15,7 @@ categories:
   - Costi e preventivi
 ---
 
-"Quanto costa un'ora di lavoro su fune?" È la domanda che riceviamo più spesso, e la risposta onesta è: **la tariffa oraria da sola non dice quasi niente**. Chi ti dà un prezzo orario senza aver visto l'edificio sta indovinando. In questa guida spieghiamo come si forma il prezzo dei lavori su fune (detti anche edilizia acrobatica), cosa fa salire o scendere il costo e come confrontare due preventivi.
+"Quanto costa un'ora di lavoro su fune?" È la domanda che riceviamo più spesso, e la risposta onesta è: **la tariffa oraria da sola non dice quasi niente**. Chi ti dà un prezzo orario senza aver visto l'edificio sta indovinando. In questa guida spieghiamo come si forma il prezzo dei lavori su fune (detti anche lavori su corda), cosa fa salire o scendere il costo e come confrontare due preventivi.
 
 Italfuni lavora a Roma e nel Lazio. Il preventivo si fa **dopo un sopralluogo gratuito**, perché è l'unico modo serio per darti una cifra.
 

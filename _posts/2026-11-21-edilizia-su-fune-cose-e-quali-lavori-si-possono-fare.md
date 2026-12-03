@@ -3,7 +3,7 @@ layout: single
 author_profile: true
 title: "Edilizia su fune: cos'è e quali lavori si possono fare"
 date: 2026-11-21
-excerpt: "Edilizia su fune, lavori su corda, edilizia acrobatica: cosa significano, quali interventi si fanno senza ponteggi, quando conviene e quando no."
+excerpt: "Edilizia su fune e lavori su corda: cosa significano, quali interventi si fanno senza ponteggi, quando conviene e quando no."
 seo_title: "Edilizia su fune: cos'è e quali lavori si fanno"
 seo_description: "Cos'è l'edilizia su fune, quali lavori si fanno senza ponteggi e quando conviene. Guida per Roma e Lazio, con sopralluogo gratuito."
 header:
@@ -15,7 +15,7 @@ categories:
   - Edilizia su fune
 ---
 
-**Edilizia su fune**, **lavori su corda** ed **edilizia acrobatica** sono nomi diversi per la stessa idea: invece di montare un ponteggio o una piattaforma, gli operatori raggiungono il punto da sistemare **scendendo con le funi** dal tetto o dal terrazzo. Serve a chi deve sistemare una grondaia, una facciata, un balcone o un tetto e vuole evitare i costi e i tempi dell'impalcatura.
+**Edilizia su fune** e **lavori su corda** sono due nomi per la stessa idea: invece di montare un ponteggio o una piattaforma, gli operatori raggiungono il punto da sistemare **scendendo con le funi** dal tetto o dal terrazzo. Serve a chi deve sistemare una grondaia, una facciata, un balcone o un tetto e vuole evitare i costi e i tempi dell'impalcatura.
 
 In questa guida vediamo come funziona, quali lavori si possono fare e quando invece è meglio scegliere un'altra soluzione.
 
@@ -77,7 +77,7 @@ Scrivici su WhatsApp con **due o tre foto**, l'indirizzo (o il comune) e il lavo
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Cos'è l'edilizia su fune?","acceptedAnswer":{"@type":"Answer","text":"Sono lavori edili e di manutenzione eseguiti da operatori che raggiungono il punto da sistemare con funi, senza ponteggi o piattaforme. Si chiama anche lavori su corda o edilizia acrobatica."}},
+{"@type":"Question","name":"Cos'è l'edilizia su fune?","acceptedAnswer":{"@type":"Answer","text":"Sono lavori edili e di manutenzione eseguiti da operatori che raggiungono il punto da sistemare con funi, senza ponteggi o piattaforme. Si chiama anche lavori su corda."}},
 {"@type":"Question","name":"Quali lavori si possono fare su fune?","acceptedAnswer":{"@type":"Answer","text":"Grondaie, tetti, facciate, balconi, pulizia vetri, impermeabilizzazioni, linee vita, rimozione di nidi e guano, potatura di alberi alti e altri interventi in quota."}},
 {"@type":"Question","name":"Lavorare su fune è sicuro?","acceptedAnswer":{"@type":"Answer","text":"Sì, se si usano attrezzature controllate e personale formato. La normativa prevede almeno due funi ancorate in modo indipendente, una di lavoro e una di sicurezza."}},
 {"@type":"Question","name":"Quando è meglio il ponteggio?","acceptedAnswer":{"@type":"Answer","text":"Quando i lavori sono molto estesi, lunghi o richiedono materiali pesanti. Per interventi puntuali o con accesso difficile la fune è spesso più rapida."}}
