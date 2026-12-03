@@ -16,6 +16,18 @@ faq:
     a: "Sì, operiamo a Roma e in tutta la provincia. Mandaci su WhatsApp due o tre foto, l'indirizzo e il tipo di intervento: ti diciamo subito se serve un sopralluogo e ti diamo un preventivo gratuito."
   - q: "Come capisco se il tetto va riparato o rifatto?"
     a: "Segnali tipici: infiltrazioni o macchie di umidità, tegole o coppi spostati o rotti, guaina che si stacca, canali di gronda che non scaricano. Con qualche foto e un sopralluogo gratuito ti diciamo se basta una riparazione o serve un intervento più ampio."
+  - q: "Quanto costa riparare o rifare un tetto a Roma?"
+    a: "Dipende dalla superficie, dal tipo di copertura, dai danni e da quanto è accessibile il tetto. Per questo facciamo un sopralluogo gratuito e ti diamo un preventivo scritto, con prezzo e tempi. Con 3 foto su WhatsApp capiamo già se basta una riparazione o serve un rifacimento."
+  - q: "Serve il ponteggio per lavorare sul tetto?"
+    a: "Per interventi mirati no: lavoriamo su fune e raggiungiamo il punto da sistemare senza ponteggio. Per rifacimenti molto estesi di tutta la copertura il ponteggio può essere più efficiente, e te lo diciamo dopo il sopralluogo."
+  - q: "Fate anche tetti condominiali?"
+    a: "Sì, lavoriamo su tetti di condomini e di abitazioni private. Per i condomini ti diamo un preventivo scritto e chiaro da portare in assemblea."
+  - q: "Intervenite se ho infiltrazioni dal tetto?"
+    a: "Sì. Se noti macchie di umidità o acqua che entra, non aspettare: mandaci su WhatsApp due o tre foto e l'indirizzo e ti diciamo come intervenire e con che tempi. Le infiltrazioni trascurate portano muffe e danni più seri."
+  - q: "Fate anche l'impermeabilizzazione del tetto?"
+    a: "Sì, ripariamo e rifacciamo anche le impermeabilizzazioni di tetti e terrazzi, sempre su fune. Dopo il sopralluogo ti diciamo se basta una riparazione della guaina o serve rifarla."
+  - q: "Come chiedo un preventivo per il tetto?"
+    a: "Scrivici su WhatsApp con una foto dell'edificio intero, una o due foto ravvicinate del punto che dà problemi e l'indirizzo: ti rispondiamo e fissiamo il sopralluogo gratuito."
 ---
 
 ![Ristrutturazione e manutenzione tetto Roma]({{ '/assets/foto/riparazione-tetti-su-fune.jpg' | relative_url }})
@@ -58,14 +70,34 @@ Hai ad esempio problemi con la tua **grondaia**? Allora prova a leggere qui: [ma
 
 Se invece hai **vetri** difficilmente raggiungibili o lucernari da pulire ecco il servizio che fa al caso tuo: [pulizia vetri su fune Roma]({{ '/pulizia-vetri-roma/' | relative_url }}).
 
+## Infiltrazioni dal tetto: cosa fare
+
+Macchie di umidità sul soffitto, intonaco che si stacca, tegole o coppi spostati, guaina che si solleva: sono i segnali tipici. Fai due foto da terra e una da vicino e mandale su WhatsApp: ti diciamo se serve un sopralluogo urgente. Per capire da dove entra l'acqua vedi il servizio [ricerca e riparazione infiltrazioni tetto a Roma]({{ '/ricerca-riparazione-infiltrazioni-tetto-a-roma/' | relative_url }}).
+
+## Riparazione, rifacimento o impermeabilizzazione?
+
+- **Riparazione**: poche tegole o coppi da sostituire, un tratto di guaina da sistemare, un camino o un colmo da risigillare.
+- **Impermeabilizzazione**: la copertura è sana ma l'acqua passa dal manto: si ripristina o si rifà lo strato impermeabile. Vedi [impermeabilizzazione su fune a Roma]({{ '/impermeabilizzazione-su-fune-a-roma/' | relative_url }}) e la guida [impermeabilizzazione del tetto: costo e bonus]({{ '/guide/impermeabilizzazione-tetto-costo-quando-farla-e-che-bonus-ci-sono/' | relative_url }}).
+- **Rifacimento**: il manto è a fine vita in più punti o i danni sono estesi. Si rifà la copertura, in parte o per intero.
+
+Dopo il sopralluogo ti diciamo quale delle tre ha senso: preferiamo un lavoro giusto a uno più grande del necessario.
+
+## Fune o ponteggio per il tetto
+
+La fune dà il meglio sugli interventi mirati e sui tetti difficili da raggiungere. Per rifacimenti molto estesi di un intero edificio il ponteggio può essere più efficiente. Ti consigliamo la strada che costa meno nel tuo caso: leggi [ponteggio o fune: come scegliere e quanto costa]({{ '/guide/ponteggio-o-fune-come-scegliere-e-quanto-costa/' | relative_url }}).
+
+## Tetti condominiali
+
+Se gestisci un condominio ti mandiamo un preventivo scritto da portare in assemblea, con cosa facciamo e dove. Prima di firmare vedi [lavori su fune in condominio: documenti da chiedere alla ditta]({{ '/guide/lavori-su-fune-in-condominio-documenti-da-chiedere-alla-ditta/' | relative_url }}).
+
 ## Non sei di Roma: allora cerca qui
 
 **Italfuni** lavora su tutto quanto il territorio del Lazio. Per saperne di più leggi qui:
 
-- riparazione tetti Rieti;
-- riparazione tetti Frosinone;
-- riparazione tetti Latina;
-- riparazione tetti Viterbo.
+- [riparazione tetti Rieti]({{ '/rifacimento-tetti-rieti/' | relative_url }});
+- [riparazione tetti Frosinone]({{ '/rifacimento-e-manutenzione-tetto-a-frosinone/' | relative_url }});
+- [riparazione tetti Latina]({{ '/ristrutturazione-e-manutenzione-tetto-latina/' | relative_url }});
+- [riparazione tetti Viterbo]({{ '/ristrutturazione-e-manutenzione-tetto-viterbo/' | relative_url }}).
 
 Ti abbiamo convinto? Allora chiama senza impegno per **un preventivo gratuito al 100%**. Rimarrai stupito dalla nostra professionalità e dal rapporto qualità-prezzo!
 
