@@ -11,8 +11,6 @@ permalink: /guide/lavori-su-fune-a-monterotondo/
 categories:
   - guide
   - Zone servite
-tags:
-  - monterotondo
 ---
 
 A Monterotondo convivono edifici molto diversi: il centro storico con palazzi antichi e vie strette, i condomini delle zone residenziali e le case singole verso la campagna. Ogni tipo di edificio ha problemi suoi, e proprio per questo il ponteggio non è sempre la scelta migliore.

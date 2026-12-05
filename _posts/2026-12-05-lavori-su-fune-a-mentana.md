@@ -11,8 +11,6 @@ permalink: /guide/lavori-su-fune-a-mentana/
 categories:
   - guide
   - Zone servite
-tags:
-  - mentana
 ---
 
 Mentana ha un borgo antico, con il castello e le case raccolte intorno, e tutto intorno zone residenziali con ville, villini e case isolate nel verde. Due realtà diverse, con problemi diversi.

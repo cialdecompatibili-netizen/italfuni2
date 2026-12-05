@@ -11,9 +11,6 @@ permalink: /guide/lavori-su-fune-a-santa-lucia-di-fonte-nuova/
 categories:
   - guide
   - Zone servite
-tags:
-  - santa-lucia
-  - fonte-nuova
 ---
 
 Santa Lucia è una zona prevalentemente residenziale, con ville, villini e piccoli condomini, spesso con giardino e alberi. Per questo i lavori in quota più richiesti riguardano soprattutto **il verde che arriva al tetto** e la manutenzione ordinaria.
