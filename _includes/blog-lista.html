@@ -172,9 +172,10 @@
 <div class="blog-head">
   {%- if include.cat -%}<p class="blog-count"><a href="{{ '/blog/' | relative_url }}">Blog</a> &rsaquo; {{ include.cat }}</p>{%- endif -%}
   <nav class="blog-topics" aria-label="Argomenti">
-    <a href="{{ '/blog/' | relative_url }}"{% unless include.cat %} class="on" aria-current="page"{% endunless %}>Tutti</a>
+    <a href="{{ '/blog/' | relative_url }}"{% unless include.cat %} class="on" aria-current="page"{% endunless %}>Tutti ({{ site.posts.size }})</a>
     {%- for c in tutte -%}{%- if c != "guide" -%}
-    <a href="{{ c | slugify | prepend: '/blog/' | append: '/' | relative_url }}"{% if c == include.cat %} class="on" aria-current="page"{% endif %}>{{ c }}</a>
+    {%- assign nc = site.posts | where_exp: "p", "p.categories contains c" | size -%}
+    <a href="{{ c | slugify | prepend: '/blog/' | append: '/' | relative_url }}"{% if c == include.cat %} class="on" aria-current="page"{% endif %}>{{ c }} ({{ nc }})</a>
     {%- endif -%}{%- endfor -%}
   </nav>
 </div>
