@@ -32,8 +32,6 @@ faq:
     a: "Sì, lavoriamo su vetrate di condomini, uffici, negozi e capannoni a Roma e provincia. Mandaci su WhatsApp una foto dell'edificio e l'indirizzo: ti diciamo se serve un sopralluogo e ti diamo un preventivo scritto."
 ---
 
-![Pulizia vetri roma]({{ '/assets/foto/pulizia-vetri-su-fune-italfuni-2.jpg' | relative_url }})
-
 Avete bisogno di una pulizia di vetri e vetrate che operi su tutta la provincia di Roma? Sei proprio nel posto giusto!
 
 {% include servizio-cta.html tipo="mini" %}
