@@ -17,7 +17,7 @@ categories:
 
 **Lavori su corda** e **lavori su fune** sono la stessa cosa: operatori formati raggiungono il punto da sistemare **senza ponteggio**, scendendo dall'alto con **doppia fune**. A Roma, tra palazzi alti, centri storici e strade strette dove montare un ponteggio è lento e costoso, è spesso la soluzione più pratica. Il quadro completo è in [cos'è l'edilizia su fune]({{ '/guide/edilizia-su-fune-cose-e-quali-lavori-si-possono-fare/' | relative_url }}); per capire quando conviene rispetto al ponteggio leggi [ponteggio o fune]({{ '/guide/ponteggio-o-fune-come-scegliere-e-quanto-costa/' | relative_url }}).
 
-{% include servizio-cta.html tipo="mini" testo="Mandaci 3 foto su WhatsApp: ti diciamo se il lavoro si può fare su fune." %}
+{% include servizio-cta.html tipo="mini" testo="Mandaci 3 foto su WhatsApp: ti diciamo se il lavoro si può fare su fune." link="/servizio/edilizia-su-fune-roma/" linktesto="Edilizia su fune a Roma" %}
 
 ## In breve
 
@@ -81,6 +81,8 @@ Dipende dal lavoro e dal luogo: per interventi su facciate o aree pubbliche o vi
 Sì, a Roma e in tutto il Lazio.
 
 ## Come ottenere un preventivo reale
+
+Cerchi un'impresa per lavori su corda a Roma? Guarda il [servizio di edilizia su fune a Roma]({{ '/servizio/edilizia-su-fune-roma/' | relative_url }}) con tutti gli interventi che facciamo.
 
 1. Mandaci **3 foto su WhatsApp**: l'insieme, il punto critico e un dettaglio.
 2. **Sopralluogo gratuito** a Roma e nel Lazio.

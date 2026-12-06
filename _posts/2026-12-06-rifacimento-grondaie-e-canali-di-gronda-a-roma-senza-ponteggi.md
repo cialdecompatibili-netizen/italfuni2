@@ -17,7 +17,7 @@ categories:
 
 Rifare o sostituire una grondaia **non richiede per forza il ponteggio**: gli operatori raggiungono il bordo del tetto dall'alto, su **doppia fune**, e lavorano tratto per tratto. Su palazzi, ville e condomini di Roma questo vuol dire **niente cantiere sul marciapiede**, tempi più rapidi e nessun noleggio di ponteggio da pagare. Per il confronto completo tra i metodi leggi [grondaie senza ponteggi]({{ '/guide/grondaie-riparazione-sostituzione-rifacimento-senza-ponteggi/' | relative_url }}); per il quadro generale, la guida su [edilizia senza ponteggi]({{ '/guide/edilizia-senza-ponteggi-quali-lavori-si-possono-fare-e-quando-conviene/' | relative_url }}).
 
-{% include servizio-cta.html tipo="mini" testo="Mandaci 3 foto su WhatsApp: ti diciamo se basta una riparazione o conviene rifare." %}
+{% include servizio-cta.html tipo="mini" testo="Mandaci 3 foto su WhatsApp: ti diciamo se basta una riparazione o conviene rifare." link="/manutenzione-e-sostituzioni-pulizia-grondaie-roma/" linktesto="Servizio grondaie a Roma" %}
 
 ## In breve
 
@@ -87,6 +87,8 @@ Le grondaie sono parti comuni: di norma decide l'assemblea. Per ripartizione e d
 Sì, a Roma e in tutto il Lazio.
 
 ## Come ottenere un preventivo reale
+
+Cerchi una ditta per le grondaie a Roma? Qui trovi il [servizio completo di pulizia, riparazione e sostituzione grondaie a Roma]({{ '/manutenzione-e-sostituzioni-pulizia-grondaie-roma/' | relative_url }}).
 
 1. Mandaci **3 foto su WhatsApp**: l'insieme del lato, la grondaia e il punto che perde.
 2. **Sopralluogo gratuito** a Roma e nel Lazio.

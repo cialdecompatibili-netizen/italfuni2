@@ -37,6 +37,9 @@
 <div class="sv-mini">
   <p>{{ include.testo | default: "Hai un dubbio o vuoi una risposta rapida? Scrivici due righe e una foto su WhatsApp." }}</p>
   <a class="sv-btn sv-btn--wa" href="{{ sv_wa }}" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+  {%- if include.link %}
+  <a class="sv-btn sv-btn--form" href="{{ include.link | relative_url }}">{{ include.linktesto | default: "Vedi il servizio" }} &rarr;</a>
+  {%- endif %}
 </div>
 {%- else -%}
 <aside class="sv-cta" aria-label="Richiedi un preventivo">

@@ -60,3 +60,10 @@ Sito Jekyll su GitHub Pages: https://cialdecompatibili-netizen.github.io/edilext
 - Da fare: seconda passata sui 15 articoli, partendo da quelli con piu impressioni (grondaie, lavori su corda Roma, tetto Roma). Poi aggiungere link dalla pagina madre ai 15 articoli.
 - Foto: tutti i post usano `blog-edilizia-su-fune.webp` tranne vetri. Categorie usate: Condomini, Edilizia su fune, Tetti, Grondaie, Vetri, Condizionatori, Sicurezza: devono combaciare con `_pages/cat-*.md` (Condomini, Grondaie, Condizionatori, Sicurezza non verificate).
 - Appunti di ricerca: `NOTE-SENZA-PONTEGGI.md` nella root (e' pubblico: spostarlo se serve).
+
+## Logica conversione guide (da analisi Search Console 6 dicembre 2026)
+- Le query sono quasi tutte da cliente ("roma", "vicino a me", "chi chiamare", "ditta per"): chi cerca vuole assumere. Il problema e' la posizione (15-40) e il passaggio guida -> pagina servizio, non il testo.
+- Ogni guida deve avere: (1) striscia mini in alto con {% include servizio-cta.html tipo="mini" testo="..." link="/<pagina-servizio>/" linktesto="Servizio X a Roma" %} (WhatsApp + link alla pagina che ranka), (2) frase "Cerchi una ditta per X a <citta>? Vedi il servizio ..." sotto "Come ottenere un preventivo reale".
+- Pagine servizio da linkare: grondaie Roma /manutenzione-e-sostituzioni-pulizia-grondaie-roma/ (493 impr, CTR 1.4%), edilizia su fune Roma /servizio/edilizia-su-fune-roma/ (249 impr), tetti Roma /ristrutturazione-e-manutenzione-tetti-roma/ (169 impr). Per altre citta' usare la pagina servizio della citta'.
+- Il messaggio WhatsApp parte con il titolo della guida: guardando i messaggi in arrivo si capisce quale guida converte.
+- Priorita' seconda passata: query con molte impressioni e 0 clic (edilizia su fune, riparazione grondaie, sostituzione grondaie, pulizia vetrate Roma, linee vita Frosinone/Viterbo/Latina).

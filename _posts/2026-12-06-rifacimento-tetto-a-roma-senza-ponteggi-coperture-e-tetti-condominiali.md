@@ -17,7 +17,7 @@ categories:
 
 Il tetto si può rifare, in tutto o in parte, **con meno ponteggio possibile**: molti lavori sul manto si fanno **su fune**, a tratti, senza occupare strada e marciapiede. Per i **rifacimenti totali** molto estesi, dopo il sopralluogo ti diciamo con onestà se servono altre soluzioni. Vedi anche [ponteggio o fune]({{ '/guide/ponteggio-o-fune-come-scegliere-e-quanto-costa/' | relative_url }}) e la guida generale su [edilizia senza ponteggi]({{ '/guide/edilizia-senza-ponteggi-quali-lavori-si-possono-fare-e-quando-conviene/' | relative_url }}).
 
-{% include servizio-cta.html tipo="mini" testo="Mandaci 3 foto del tetto su WhatsApp: ti diciamo se basta una riparazione o serve rifare." %}
+{% include servizio-cta.html tipo="mini" testo="Mandaci 3 foto del tetto su WhatsApp: ti diciamo se basta una riparazione o serve rifare." link="/ristrutturazione-e-manutenzione-tetti-roma/" linktesto="Servizio tetti a Roma" %}
 
 ## In breve
 
@@ -89,6 +89,8 @@ Una ispezione con foto indica quanto è diffuso il danno. Se è localizzato bast
 Per alcuni interventi di ristrutturazione possono esserci detrazioni: verifica con il tuo commercialista o con un tecnico abilitato.
 
 ## Come ottenere un preventivo reale
+
+Cerchi una ditta per il tetto a Roma? Vedi il [servizio di ristrutturazione e manutenzione tetti a Roma]({{ '/ristrutturazione-e-manutenzione-tetti-roma/' | relative_url }}).
 
 1. Mandaci **3 foto su WhatsApp** del tetto: l'insieme, il punto critico e un dettaglio.
 2. **Sopralluogo gratuito** a Roma e nel Lazio.
