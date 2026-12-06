@@ -49,3 +49,14 @@ Sito Jekyll su GitHub Pages: https://cialdecompatibili-netizen.github.io/edilext
 
 ## Prezzi (da Mirco, 3 dicembre 2026)
 - Non esistono prezzi da pubblicare e Mirco non li sa: non chiederli piu' e non scrivere cifre in euro ne' 'da X a Y'. Il preventivo si ottiene compilando il modulo contatti o mandando 3 foto su WhatsApp: nelle pagine spiegare da cosa dipende il prezzo e rimandare a quel modulo/WhatsApp.
+
+## Serie articoli "X senza ponteggi" a passate (da Mirco, 6 dicembre 2026)
+- Obiettivo: intercettare ricerche tipo "pulizia vetri senza ponteggi". Title sempre "X senza ponteggi: ..." (anche "... a Roma senza ponteggi"). Pagina madre: `/guide/edilizia-senza-ponteggi-quali-lavori-si-possono-fare-e-quando-conviene/`.
+- Logica a passate. PRIMA passata = ricerca web dei temi caldi + articolo MINIMAL (circa 250 parole: "In breve", pochi punti chiave, 2 FAQ, CTA WhatsApp) che fa da linea guida. SECONDA passata = lo stesso articolo riscritto approfondito (formattazione, grassetti, sezioni, FAQ con JSON-LD, sull'esempio di `2026-12-03-pulizia-vetri-e-vetrate-quanto-costa-e-ogni-quanto-farla.md`). NON scrivere subito l'articolo lungo e non pubblicare solo appunti.
+- Lavorare a lotti di 5 articoli, un solo commit per lotto (push_files). Alternare un lotto scelto per profitto e uno scelto dai dati degli utenti.
+- Dati utenti: zip Search Console in Downloads (`https___italfuni.it_-Performance-on-Search-<data>.zip`). Estrarre in `claudetemp` con PowerShell (Expand-Archive) e leggere `Query.csv` e `Pagine.csv`. `Downloads\ft_perf` e' di un altro sito. Scegliere le query con molte impressioni e zero clic.
+- Lotti fatti, tutti prima passata, data 2026-12-06. Lotto 1-5: facciata, balconi e frontalini, tinteggiatura, tetto e infiltrazioni, impermeabilizzazione terrazzo e copertura. Lotto 6-10: cornicioni e intonaci, sigillature, vetri, pulizia grondaie, condizionatore. Lotto 11-15 (da dati): lavori su corda a Roma, rifacimento grondaie Roma, rifacimento tetto Roma, linee vita Frosinone/Viterbo/Latina/Rieti, lucernari e capannoni.
+- Prossimi candidati da dati: potatura alto fusto (Rieti e Frosinone, la pagina potatura Frosinone ha 15 clic), restauro facciate storiche e centri storici, insegne in quota, pulizia vetrate Roma, fotovoltaico, pioggia di guano. Le query di Bologna e Firenze sono fuori zona. Le query con "edilizia acrobatica" NON si usano (regola sopra).
+- Da fare: seconda passata sui 15 articoli, partendo da quelli con piu impressioni (grondaie, lavori su corda Roma, tetto Roma). Poi aggiungere link dalla pagina madre ai 15 articoli.
+- Foto: tutti i post usano `blog-edilizia-su-fune.webp` tranne vetri. Categorie usate: Condomini, Edilizia su fune, Tetti, Grondaie, Vetri, Condizionatori, Sicurezza: devono combaciare con `_pages/cat-*.md` (Condomini, Grondaie, Condizionatori, Sicurezza non verificate).
+- Appunti di ricerca: `NOTE-SENZA-PONTEGGI.md` nella root (e' pubblico: spostarlo se serve).
